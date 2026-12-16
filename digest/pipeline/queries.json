@@ -586,7 +586,7 @@
  "_group_rules": "A group counts if one of its 'keywords' matches the title/abstract (title = full weight, abstract only = 0.6x), or if the paper was returned by that group's search (0.6x). 'require_imaging' = also needs an EEG/MEG/fMRI/PET-type word; 'all_of' = all listed groups must match ('@imaging' imaging word, '@self' this group's own keywords); 'also_requires_re' = an extra regex that must match. reviews_only groups only feed the separate reviews list.",
  "keyword_negations": {
   "_comment": "if a keyword's match is only explained by a non-psychedelic usage, ignore it",
-  "\\bdmt\\b": "disease[- ]modifying|\\bdmts\\b|dance[/ -]?movement|movement therapy|terephthalate",
+  "\\bdmt\\b": "disease[- ]modifying|\\bdmts\\b|dance[/ -]?movement|movement therapy|terephthalate|dilatometer|tailings|vision-language|dmt-attack",
   "\\blsd\\b": "least significant difference"
  },
  "current_analyses": {

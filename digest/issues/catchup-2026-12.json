@@ -1,0 +1,451 @@
+{
+ "name": "Psychedelic Research Digest",
+ "issue": "Catch-up (12 Oct to 13 Dec 2026)",
+ "headline": "Two months in review: the 5-MeO-DMT evidence grows, retreats shift attachment, and PET finds no synaptic boost after psychedelics",
+ "date_line": "Special catch-up issue prepared Wednesday 16 December 2026, covering papers that first appeared online between 12 October and 13 December 2026",
+ "intro": [
+  "This special issue catches you up on roughly the last two months, so it is longer than a normal week. Papers that were already in the sample you received today are not repeated. Within each section the papers with a full summary come first and shorter notes follow.",
+  "On the short-acting side, beyond the JAMA mebufotenin trial you have already covered, there is the first prospective study of the ibogaine and 5-MeO-DMT retreat model in US veterans, a CNS Drugs review that pulls the 5-MeO-DMT pharmacology together, and two DMT-harmine studies, one on the brain in the days after dosing and one on the social side of group sessions. The strongest thread for your relationships work is a Swedish retreat cohort showing lasting gains in attachment security and connectedness, alongside a mescaline study that ties emotional empathy to the 5-HT2A receptor.",
+  "On the brain side, two independent synaptic-density PET studies, one from your centre with DMT and ketamine and one with psilocybin in depression, find no measurable rise in synaptic density after the drug, while a preprint shows that LSD and DMT slow the haemodynamic response in fMRI. Breathwork again looks psychedelic in the EEG, and the papers on the self and meditation that you asked for are in section 4."
+ ],
+ "sections": [
+  {
+   "title": "DMT and 5-MeO-DMT",
+   "items": [
+    {
+     "title": "Single intranasal administration of the psychedelic mebufotenin for treatment-resistant depression: a randomized clinical trial",
+     "url": "https://doi.org/10.1001/jama.2026.18380",
+     "byline": "David Feifel, Mathieu Seynaeve, Wieslaw Jerzy Cubala … Robert Conley (15 authors, several from AtaiBeckley) · JAMA · first indexed 27 Oct 2026",
+     "summary": "You have covered this one already, so briefly. In a 38-site phase 2b trial, 193 adults with treatment-resistant depression received a single intranasal dose of mebufotenin benzoate (8 mg, 12 mg, or a 0.3 mg low-dose comparator) with psychological support. MADRS scores (the clinician-rated Montgomery-Åsberg depression scale, 0 to 60) fell by 11.1 points with 12 mg against 5.5 with 0.3 mg at day 29 (difference −5.3), 8 mg did at least as well (difference −6.2), and both doses separated from the comparator at every visit from day 2 to day 57. Remission at day 29 was 26%, 18% and 8%, almost all side effects were mild or moderate, and most participants were ready to go home within two hours.",
+     "why": "Read it alongside the CNS Drugs review in the reviews section, which sets out the inhaled 5-MeO-DMT (GH001) results, so that both clinical programmes sit side by side. The flat dose-response and the low-dose comparator remain the two details most worth discussing."
+    },
+    {
+     "title": "Ibogaine and 5-MeO-DMT treatment in Mexico: adverse events, suicidal ideation, mental health, and psychological flexibility among United States military veterans",
+     "url": "https://doi.org/10.1177/24705470261503829",
+     "byline": "Alan K. Davis, Nathan D. Sepeda, Stacey B. Armstrong … Sara Ellis (8 authors) · Chronic Stress · 30 Oct 2026",
+     "summary": "This is the first prospective study of the combined ibogaine and 5-MeO-DMT treatment that US veterans travel to Mexico for. It followed 113 veterans (95% male, mean age 46) from before treatment to one week, three months and nine months afterwards. Adverse events were infrequent and transient (4 to 9% at each time point), and self-reported PTSD, depression and anxiety fell with very large effect sizes (partial eta squared 0.64 to 0.74), as did suicidal ideation (0.24), with improvements appearing within a week and largely holding to nine months. A more intense acute experience predicted larger PTSD and anxiety reductions, and psychological flexibility mediated the link between the acute effects and PTSD improvement.",
+     "why": "It gives the first prospective data on the 5-MeO-DMT retreat model that is growing quickly in the US, and the mediation by psychological flexibility is a testable mechanism. Everything is self-reported, there is no control group, and the authors themselves call for randomised trials before the treatment is offered in the US."
+    },
+    {
+     "title": "DMT-induced aberrant salience and suggestibility correlate with mystical experiences and positive emotionality",
+     "url": "https://doi.org/10.1038/s41598-026-79990-1",
+     "byline": "Isabel Wießner, Marcelo Falchi-Carvalho, Sophie Laborde … Dráulio B. Araújo (10 authors) · Scientific Reports · 23 Nov 2026",
+     "summary": "In a placebo-controlled crossover study, 25 healthy volunteers inhaled 60 mg DMT and an active placebo of 0.6 mg DMT two hours apart. DMT raised every aberrant-salience factor (a psychosis-relevant measure), most forms of suggestibility (a therapy-relevant one) and most dimensions of the experience. Aberrant salience correlated with mystical experience and with positive emotion such as joy and bliss, while suggestibility tracked the same positive emotions but went inversely with dysphoria and ineffability, which leads the authors to argue that emotion, more than mystical experience itself, links the two. An exploratory item suggested that mystical experiences could be induced by suggestion after DMT.",
+     "why": "It comes from the same Natal group as the DMT and LSD comparison in the sample issue and offers a framework for treating DMT as both a psychosis model and a therapy model. Inhaled DMT against a 0.6 mg active placebo is also a design worth knowing for future DMT work."
+    },
+    {
+     "title": "Beyond dose: perceived group support as a person-level predictor of emotional breakthrough and psychological insight during DMT–harmine administration",
+     "url": "https://doi.org/10.21203/rs.3.rs-11191322/v1",
+     "byline": "Jonas T. T. Schlomberg, John W. Smallridge, Joëlle Dornbierer … Milan Scheidegger (14 authors) · Research Square · 10 Nov 2026",
+     "tag": "Preprint",
+     "summary": "Using data from a randomised controlled trial of oromucosal DMT with harmine given in a group setting, the authors describe three layers to the acute experience. Dose increased emotional breakthrough, mystical experience and psychological insight. How supported each person felt by the group, which behaved as a stable trait of the person rather than something that varied from session to session, explained a substantial share of the remaining differences between people in emotional breakthrough and insight, though not in mystical experience. A more approach-oriented personality before the session predicted a more favourable view of the group.",
+     "why": "It puts a number on the social part of set and setting for a DMT formulation, which bears directly on group and retreat delivery of short-acting psychedelics. The abstract gives no sample size, so it is worth checking the paper before leaning on it."
+    },
+    {
+     "title": "Exploring subacute effects of a DMT and harmine meditation retreat on the brain's control energy landscape",
+     "url": "https://doi.org/10.64898/2026.11.07.764538",
+     "byline": "Isabella Llano, Kat Hefter, Suman S. Kulkarni … Danielle S. Bassett (7 authors) · bioRxiv · 11 Nov 2026",
+     "tag": "Preprint",
+     "summary": "Resting-state fMRI came from a placebo-controlled trial in which 39 people (19 on an ayahuasca-inspired DMT plus harmine formulation, 20 on placebo) were scanned before and after a three-day meditation retreat. Using network control theory, which estimates the energy needed to move the brain between states on a structural connectome, the authors found no global shift in that energy. The effects were network-specific and depended on the timescale modelled, with a higher cost for the central executive network and a lower cost for the visual network in the DMT group.",
+     "why": "It is one of the few studies to look at the days after a DMT experience rather than the acute state, and it combines DMT with meditation. The authors stress that the effects are small and heterogeneous and need confirming in larger samples."
+    },
+    {
+     "title": "Set, setting and substance in ayahuasca ceremonies and their association with altered self-awareness experiences: an exploratory investigation",
+     "url": "https://doi.org/10.1007/s44192-026-00638-7",
+     "byline": "Rafael Rodrigues, Marcio S. C. Longo, Fernando R. Beserra … Daniel C. Mograbi (9 authors) · Discover Mental Health · 31 Oct 2026",
+     "summary": "In all, 483 people answered surveys before and after ayahuasca ceremonies, and the authors asked what best explained changes in self-awareness such as ego dissolution and mystical experience. Mindset was the strongest correlate, especially baseline aberrant salience, interoceptive sensibility, metaphysical beliefs and spiritual wellbeing. A higher perceived dose went with more intense experiences and concomitant cannabis or sananga use with less intense ones, while setting and sociodemographic factors mattered little.",
+     "why": "It is a large naturalistic test of set against setting for a DMT-containing brew, and it suggests the person brings more than the room does. The design is exploratory, as the authors note."
+    },
+    {
+     "title": "Evaluation of the effects of different doses of ayahuasca on intelligence and verbal memory in healthy volunteers: a preliminary, exploratory, double-blind, randomized, placebo-controlled study",
+     "url": "https://doi.org/10.1097/jcp.0000000000002267",
+     "byline": "Caio César de Paula, Anna B. Vicentini, Lorena T. L. Guerra … Rafael G. dos Santos (12 authors) · Journal of Clinical Psychopharmacology · 19 Oct 2026",
+     "summary": "In 28 healthy volunteers given placebo or ayahuasca at 0.5, 1.0 or 1.5 mL/kg (seven per group), a single dose did not change IQ or verbal memory, apart from poorer delayed recall at four hours in the lowest-dose group than with placebo, and nothing persisted at 21 days."
+    },
+    {
+     "title": "Behavioral shifts in natural speech, language, and facial expression following ayahuasca ceremonies",
+     "url": "https://doi.org/10.1177/28314425261484374",
+     "byline": "Michael D. Masucci, Alex S. Cohen, Christopher R. Cox … Brandon Weiss (7 authors) · Psychedelic Medicine · 21 Oct 2026",
+     "summary": "Fifteen people, eight of them veterans with reported trauma, recorded short video diaries several times a day before, during and after a week of ayahuasca ceremonies led by Shipibo-Conibo practitioners. The content, structure, sentiment and length of their language changed after ayahuasca, head movement changed slightly, and the changes faded over the following week."
+    }
+   ]
+  },
+  {
+   "title": "Psychedelic therapy and what drives the effect",
+   "items": [
+    {
+     "title": "Sex-related differences in outcomes following psilocybin or escitalopram: a Bayesian secondary analysis",
+     "url": "https://doi.org/10.1007/s00213-026-07177-7",
+     "byline": "Aline Frick, Grace Blest-Hopley, Manesh Girn … Robin Carhart-Harris (6 authors, incl. David Erritzoe and David Nutt) · Psychopharmacology · 26 Oct 2026",
+     "summary": "A Bayesian reanalysis of the Imperial trial comparing psilocybin with escitalopram in 59 adults with depression (20 of them women) found no overall sex difference on any outcome. Within the psilocybin arm, women ended with lower anxiety than men (STAI difference −8.8), although this depended on the prior chosen, the sex-by-treatment interaction was inconclusive, and the depression scales showed no sex differences. On sexual dysfunction, men reported less with psilocybin than with escitalopram, and within the escitalopram arm women reported less than men.",
+     "why": "It comes from your own group, and the sexual-dysfunction result connects directly to your work on psychedelics and sexual functioning. Twenty women in total is the obvious limit, which the authors use to argue for sex-balanced trials that also record hormonal and reproductive factors."
+    },
+    {
+     "title": "Effects of psilocybin with psychological support on anhedonia in treatment-resistant depression: a randomized controlled pilot trial",
+     "url": "https://doi.org/10.1016/j.jad.2026.122676",
+     "byline": "Andrew M. Novick, Tiffany M. Love, Rachel L. Johnson … Scott M. Thompson (18 authors) · Journal of Affective Disorders · 30 Oct 2026",
+     "summary": "Twenty people with treatment-resistant depression received 25 mg or 1 mg psilocybin with psychological support. The primary outcome, anhedonia on the Dimensional Anhedonia Rating Scale at week 1, missed significance (difference 11.2, p = .073), but anhedonia had improved more with 25 mg by week 8 (difference 14.7, p = .018), and overall depression on the MADRS improved more with 25 mg at both week 1 and week 8 (by about 12 points, p = .002).",
+     "why": "A negative primary endpoint with positive secondary ones in a sample of 20 is a reason for a proper trial rather than evidence of an anhedonia-specific effect, which is how the authors frame it too."
+    },
+    {
+     "title": "Connectedness as a mechanism of change in psilocybin-assisted cognitive behavioral therapy for major depressive disorder",
+     "url": "https://doi.org/10.1016/j.psyche.2026.100044",
+     "byline": "Lorenzo A. Miller, Cordelia Kuiper-Rauch, Keren Chen … Marc J. Weintraub (6 authors) · Psychedelics · 14 Oct 2026",
+     "summary": "In an open-label trial of psilocybin-assisted cognitive behavioural therapy (12 therapy sessions and doses of 10 mg and 25 mg over four months), connectedness rose from 41.8 to 56.6 by the end of treatment in 15 participants (g = 0.62) but slipped back to 50.7 at three months. Larger gains in connectedness predicted better depression and functioning at follow-up, with preliminary evidence that connectedness mediated the link between the acute experience and symptom change. A companion paper from the same trial (Weintraub et al., Psychedelic Medicine, 1 December) found that mystical experiences and psychological insight tracked changes in depression, emotion regulation and negative schemas.",
+     "why": "Connectedness as a mediator links naturally to your interest in relationships, and its fading by three months is a useful caveat. Both papers come from an open-label study of 15 to 16 people."
+    },
+    {
+     "title": "MDMA-assisted therapy for social anxiety disorder: a randomized, open-label, wait-list controlled trial",
+     "url": "https://doi.org/10.1016/j.jad.2026.122710",
+     "byline": "Jason B. Luoma, M. Kati Lear, Brian Pilecki … Christopher S. Stauffer (12 authors) · Journal of Affective Disorders · 6 Nov 2026",
+     "summary": "Twenty adults with social anxiety disorder were randomised to MDMA-assisted therapy (three preparation sessions, two MDMA sessions and six integration sessions) or a 16-week waitlist. At 16 weeks the treated group had improved by 43 more points on the Liebowitz Social Anxiety Scale than the waitlist group (Hedges' g = 2.8), with better functioning, and there were no serious adverse events.",
+     "why": "The effect is very large, but it is measured against a waitlist and without blinding, so expectancy is unaccounted for. Shame, belongingness and self-compassion were measured as candidate processes, which overlaps with the relational outcomes you study."
+    },
+    {
+     "title": "Persisting psychological complications following the use of classic psychedelics: a qualitative study of help-seeking experiences",
+     "url": "https://doi.org/10.1177/02698811261493120",
+     "byline": "Lisa Maria Jöbstl, Bente Lubahn, Ebru Kaya … Tomislav Majić (10 authors) · Journal of Psychopharmacology · 1 Nov 2026",
+     "summary": "Thirteen adults with persisting problems after naturalistic psychedelic use, ten of them with hallucinogen persisting perception disorder and six with depersonalisation or derealisation, were interviewed about seeking help. Three themes emerged. Idealised media and scientific portrayals shaped their use and delayed recognition of harm; stigma, silence and self-blame held back help-seeking; and clinicians were often unprepared or dismissive, which pushed people towards online peer communities, although knowledgeable and non-judgemental clinicians did help.",
+     "why": "It is directly relevant to public communication about psychedelics, since the participants describe optimistic coverage as part of the problem. The authors argue for realistic risk communication and clinician training."
+    },
+    {
+     "title": "Changes in wellbeing, self-compassion and alexithymia in a proof of principle trial with MDMA-assisted therapy for major depressive disorder",
+     "url": "https://doi.org/10.1016/j.jpsychires.2026.11.014",
+     "byline": "Mark Berthold-Losleben, Ivar W. Goksøyr, Tor-Morten Kvam … Ole A. Andreassen (7 authors) · Journal of Psychiatric Research · 7 Nov 2026",
+     "summary": "In an open-label trial of MDMA-assisted therapy in 12 people with depression, alexithymia fell (TAS-20 down 11.8 points after treatment and 16.4 at follow-up of three months or more), self-compassion and wellbeing rose and stayed up, and none of the eight participants with at least borderline alexithymia at baseline reached that level at follow-up."
+    },
+    {
+     "title": "Psychedelic experience intensity during ketamine treatment and antidepressant outcomes",
+     "url": "https://doi.org/10.1007/s00213-026-07219-0",
+     "byline": "David S. Mathai, Sean P. Goldy, Thomas D. Hull … Matteo Malgaroli (7 authors) · Psychopharmacology · 18 Nov 2026",
+     "summary": "In 3,637 adults treated with sublingual ketamine through a telehealth programme, a stronger subjective psychedelic intensity at two weeks predicted larger drops in depression at four weeks, independently of dose."
+    },
+    {
+     "title": "Safety and efficacy of psilocybin-assisted therapy for alcohol use disorder: open-label extension of a phase II randomized controlled trial",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2026.113387",
+     "byline": "Broc A. Pagni, Stephen Ross, Sarah Mennenga … Michael P. Bogenschutz (14 authors) · Drug and Alcohol Dependence · 15 Oct 2026",
+     "summary": "After the blinded phase of the phase II alcohol use disorder trial, 59 participants received one open-label dose of psilocybin. It was well tolerated, but among the heavier drinkers the reductions in drinking seen at month 1 returned to entry levels afterwards."
+    }
+   ]
+  },
+  {
+   "title": "Sexuality, relationships and wellbeing",
+   "items": [
+    {
+     "title": "Enduring increases in attachment security following psychedelic retreats: prospective pre-, post-, and follow-up findings",
+     "url": "https://doi.org/10.1080/14616734.2026.2762533",
+     "byline": "Joel Gruneau Brulin, Gustav Martling, Sebastian Östlind … Pehr Granqvist (6 authors) · Attachment & Human Development · 27 Nov 2026",
+     "summary": "In a preregistered study of 173 people attending psilocybin retreats, assessed seven times from baseline to 12 months, attachment avoidance (d = 0.41 to 0.50) and attachment anxiety (d = 0.20 to 0.26) decreased and state attachment security rose (d = 0.22 to 0.59), with the largest changes in those who started out most insecure. People who were more avoidant at baseline had somewhat more challenging experiences and viewed the retreat setting less favourably, and mystical experiences predicted larger gains in state security.",
+     "why": "Attachment is one of the clearest bridges between psychedelic effects and romantic relationships, and here the change lasts a year. The study is uncontrolled and naturalistic, so the effects of the retreat cannot be separated from those of the drug."
+    },
+    {
+     "title": "Connectedness as a candidate pathway linking psilocybin retreat experiences to sustained wellbeing: a prospective naturalistic study",
+     "url": "https://doi.org/10.3389/fpsyt.2026.1924069",
+     "byline": "Maria Åkesson, Pehr Granqvist, Robert Johansson … Joel Gruneau Brulin (4 authors) · Frontiers in Psychiatry · 28 Oct 2026",
+     "summary": "In the same cohort of 173 retreat participants, wellbeing rose from below Swedish population norms to roughly normal levels and stayed there over 12 months. Of the candidate pathways, increased connectedness had the strongest association with improved wellbeing, followed by reduced trait anxiety and by absorption, and the link between mystical experience and wellbeing weakened substantially once connectedness was taken into account.",
+     "why": "Together with the attachment paper, it points to relational change as a route to lasting wellbeing outside clinical settings. As the authors say, an observational design cannot show causation."
+    },
+    {
+     "title": "Mescaline enhances emotional empathy via 5-HT2A receptor activation",
+     "url": "https://doi.org/10.1177/02698811261504423",
+     "byline": "Aaron Klaiber, Patrick Vizeli, Nimmy Varghese … Yasmin Schmid (6 authors, incl. Matthias Liechti) · Journal of Psychopharmacology · 19 Nov 2026",
+     "summary": "Sixteen healthy volunteers received placebo, mescaline at 100, 200, 400 and 800 mg, and 800 mg mescaline after 40 mg ketanserin, a drug that blocks the 5-HT2A receptor, in a crossover design. Mescaline raised feelings of happiness and trust and increased emotional empathy in a dose-dependent way while reducing cognitive empathy. Plasma oxytocin rose with dose, significantly at 400 and 800 mg, and ketanserin abolished the effects on both empathy and oxytocin.",
+     "why": "It is a clean receptor-blockade demonstration that a classic psychedelic's prosocial effects run through 5-HT2A, which matters for thinking about why psychedelics might help relationships. The split between emotional and cognitive empathy is worth keeping in mind."
+    },
+    {
+     "title": "Psychedelic drug use and romantic relationship functioning",
+     "url": "https://doi.org/10.1080/02791072.2026.2743939",
+     "byline": "Robert Hutto, Nicole Amada, Jacob Shane · Journal of Psychoactive Drugs · 15 Oct 2026",
+     "summary": "Using the US National Couples' Health and Time Study, the authors compared people reporting past-year psychedelic use, stimulant or opioid use, and no illicit drug use. Psychedelic users resembled non-users on most relationship measures apart from lower commitment, whereas stimulant and opioid users fared worse on satisfaction, coping as a couple, marital risk, negative interactions and abuse perpetration. Compared with stimulant and opioid users, psychedelic users reported fewer negative interactions and lower odds of perpetrating partner abuse.",
+     "why": "It is one of the few population-level looks at psychedelic use and how couples function, which is useful context for your relationships work. Because it is cross-sectional, it tells you about who uses psychedelics rather than what psychedelics do."
+    },
+    {
+     "title": "Sexuality, gender, and the transformative potential of ayahuasca: a naturalistic inquiry",
+     "url": "https://doi.org/10.1080/19419899.2026.2755809",
+     "byline": "Matthew X. Lowe, Oona Coffey, Phillip L. Hammack … Heather Jackson (6 authors) · Psychology & Sexuality · 11 Nov 2026",
+     "summary": "Nineteen people who identified as a sexual or gender minority were interviewed after a two-day ayahuasca ritual. Six themes emerged, among them affirmation of existing self-knowledge, a sense of community connection, acceptance of gender imaginaries (particularly a closer connection to femininity), psychological liberation through self-acceptance and the shedding of normative thinking, and the reworking of personal narratives towards a positive identity.",
+     "why": "These are rare qualitative data on sexuality and gender identity in the psychedelic experience, and the authors' emphasis on queer-affirming set and setting is directly relevant to the sexuality strand of your work."
+    },
+    {
+     "title": "Could an empathogen like MDMA help prevent sexual offending?",
+     "url": "https://doi.org/10.1016/j.psyche.2026.100048",
+     "byline": "Petros D. Petridis, Cristie Strongman, Rick Doblin · Psychedelics · 14 Nov 2026",
+     "summary": "A hypothesis paper proposing a small proof-of-concept trial of MDMA-assisted psychotherapy for help-seeking people with paraphilic disorders. The authors argue that MDMA lowers shame and fear while increasing closeness and emotional empathy, and they note that it can raise sexual desire while delaying orgasm and often impairing erectile and ejaculatory function."
+    }
+   ]
+  },
+  {
+   "title": "Brain, self and meditation",
+   "items": [
+    {
+     "title": "Investigating molecular and hemodynamic effects of LSD in the human brain",
+     "url": "https://doi.org/10.1038/s41593-026-02462-2",
+     "byline": "Drummond E-Wen McCulloch, Kristian Larsen, Annette Johansen … Gitte Moos Knudsen (22 authors) · Nature Neuroscience · 12 Oct 2026",
+     "summary": "Using simultaneous PET-MRI in seven healthy volunteers who were blind to the dose they received, the authors established LSD's dose-occupancy relationship at the 5-HT2A receptor in humans. LSD bound the receptor with high affinity, raised global cerebral blood flow and internal carotid artery flow, and lowered global connectivity, with the connectivity change inversely related to the blood-flow change. Subjective effects lagged behind plasma levels in an anticlockwise hysteresis loop, and a separate psilocybin cohort of 25 showed both similarities and differences.",
+     "why": "These are the first in vivo target-engagement data for LSD, and the blood-flow findings matter for interpreting any psychedelic fMRI, which links to the neurovascular paper below."
+    },
+    {
+     "title": "Serotonergic psychedelics delay resting state neurovascular coupling dynamics",
+     "url": "https://doi.org/10.64898/2026.10.09.758082",
+     "byline": "Lautaro Mundel, Vicente Medel, Christopher Timmermann … Enzo Tagliazucchi (11 authors, incl. Robin Carhart-Harris) · bioRxiv · 16 Oct 2026",
+     "tag": "Preprint",
+     "summary": "Applying blind deconvolution to BOLD fMRI under LSD and DMT, the authors found that both drugs lengthened the estimated haemodynamic delay in regions overlapping the distribution of serotonin receptors involved in psychedelic action and in vascular regulation. Deconvolving the signal made psychedelic-induced connectivity changes easier rather than harder to detect, suggesting that vascular effects mask real changes rather than create spurious ones, and a whole-brain biophysical model linked the delay to stronger flow-dependent feedback.",
+     "why": "It bears directly on DMT imaging and makes a strong case for modelling the haemodynamic response in psychedelic fMRI rather than assuming a standard one."
+    },
+    {
+     "title": "Neurite complexity and plasticity markers track synaptic vesicle density in the living human brain: a multimodal PET-MRI-EEG study",
+     "url": "https://doi.org/10.64898/2026.10.12.758444",
+     "byline": "Claudio Agnorelli, Joseph M. Peill, Danielle L. Kurtin … David Erritzøe (28 authors, incl. David Nutt, Kate Godfrey and Robin Carhart-Harris) · bioRxiv · 13 Oct 2026",
+     "tag": "Preprint",
+     "summary": "In 18 healthy volunteers, the authors combined [11C]UCB-J PET of synaptic density (SV2A) with diffusion MRI, resting fMRI and EEG plasticity tasks (roving mismatch negativity and visual long-term potentiation), before and 1 to 8 days after ketamine (n = 11) or DMT (n = 7). SV2A density, the diffusion measures and the EEG plasticity measures did not change after either drug. Across the brain, SV2A density tracked neurite orientation dispersion, frontotemporal SV2A tracked mismatch-negativity repetition suppression (r = 0.61, which replicated after the drugs) and occipital SV2A tracked visual potentiation (r = 0.54), while functional connectivity showed no consistent relationship.",
+     "why": "It is your centre's work, and it offers EEG and diffusion measures as cheaper proxies for synaptic plasticity, while finding no detectable change in synaptic density in the days after DMT."
+    },
+    {
+     "title": "Rapid antidepressant effects of psilocybin without increased SV2A binding: baseline binding predicts response",
+     "url": "https://doi.org/10.64898/2026.11.06.26367247",
+     "byline": "Hampus Yngwe, Pontus Plavén-Sigray, Max Andersson … Johan Lundberg (8 authors) · medRxiv · 8 Nov 2026",
+     "tag": "Preprint",
+     "summary": "In a preregistered PET sub-study of a randomised trial in recurrent depression, 35 people received 25 mg psilocybin or a niacin placebo with psychotherapeutic support and had [11C]UCB-J PET before and about two weeks after dosing. Despite clear clinical improvement with psilocybin, synaptic density in the hippocampus and frontal cortex did not rise relative to placebo, but higher baseline SV2A binding predicted greater improvement at two of the three preregistered time points.",
+     "why": "Read it with the Imperial SV2A paper above. Neither study finds a measurable rise in synaptic density after a psychedelic, which challenges a simple synaptogenesis account of the antidepressant effect in humans."
+    },
+    {
+     "title": "Neural and experiential dynamics of high-ventilation breathwork mirror psychedelic states",
+     "url": "https://doi.org/10.64898/2026.11.11.765965",
+     "byline": "Lana Porter, Ece Kaya, Kamlesh Chalise … Martha Nari Havenith (16 authors, incl. Christopher Timmermann) · bioRxiv · 13 Nov 2026",
+     "tag": "Preprint",
+     "summary": "EEG with 64 channels was recorded in 25 experienced practitioners during rest periods interleaved through a naturalistic high-ventilation breathwork session. Breathwork reproduced the most robust EEG signatures of classic psychedelics, namely broadband desynchronisation, higher signal complexity, lower alpha power and a flattened cortical processing hierarchy. These changes tracked the depth of the experience minute by minute and were not explained by music listening or interoception alone.",
+     "why": "It pairs with the DMT and breathwork paper in the sample issue, so two independent groups now report a psychedelic-like EEG profile under breathwork, which matters both for mechanisms and for how non-drug alternatives are communicated."
+    },
+    {
+     "title": "Language-associated brain representations covary with disruption of selfhood under psilocybin",
+     "url": "https://doi.org/10.64898/2026.10.06.757069",
+     "byline": "Greg Cooper, Devon Stoliker, Sebastian Vincent Astl Delgado … Jeremy I. Skipper (9 authors) · bioRxiv · 14 Oct 2026",
+     "tag": "Preprint",
+     "summary": "Participants listened to music and watched moving clouds during fMRI before and after 19 mg psilocybin. Pairs of participants who both reported more ego dissolution had more similar activity in a left-lateralised frontotemporal network that matched the language network (r = .38 with the Neurosynth language map, against at most .21 for the comparisons). The network's connectivity shifted away from visual cortex and towards thalamic and frontal regions, and the size of these changes tracked loss of ego and identity most strongly.",
+     "why": "It offers a concrete neural account of why the narrative self loosens under psychedelics, built on language, and fits the self theme you asked to follow."
+    },
+    {
+     "title": "Changes in self-related cognitive processes and depressive symptom severity following a single, moderate dose of psilocybin in depressed patients",
+     "url": "https://doi.org/10.1098/rstb.2025.0168",
+     "byline": "Lydia Belinger, Flora Moujaes, Robin von Rotz … Katrin H. Preller (12 authors) · Philosophical Transactions of the Royal Society B · 10 Nov 2026",
+     "summary": "In a randomised placebo-controlled trial of a single moderate dose of psilocybin (0.215 mg/kg) with psychological support in major depression, with 37 people analysed, psilocybin reduced depressive symptoms and increased positive self-concept two weeks later, and the two changes were correlated. On an fMRI self-referential processing task, psilocybin modulated caudate activity during externally directed attention, whereas placebo changed caudate activity during self-referential processing.",
+     "why": "It is clinical evidence that changes in how people see themselves move together with antidepressant response, with fMRI of self-referential processing alongside."
+    },
+    {
+     "title": "Mindful noting practice is associated with reduced posterior cingulate cortex activity following worry",
+     "url": "https://doi.org/10.1093/scan/nsag096",
+     "byline": "Lia Antico, Katherine Crocker, Joseph Casamassima … Judson A. Brewer (19 authors) · Social Cognitive and Affective Neuroscience · 8 Dec 2026",
+     "summary": "In all, 121 people (77 highly anxious, 25 with low anxiety and 19 experienced meditators) saw worry and neutral scenarios in the scanner, each followed by 30 seconds of mindful noting, in which thoughts, emotions and sensations are observed and labelled. During worry the high-anxiety group activated the posterior cingulate cortex, a default-mode hub tied to self-referential thought, more than the meditators did, and noting after worry deactivated it in every group, most strongly in the experienced meditators.",
+     "why": "It gives a preregistered and concrete mechanism for how a simple meditation technique quiets self-referential worry, which parallels the default-mode findings in psychedelic research."
+    },
+    {
+     "title": "Context shapes alpha-band electrophysiological signatures under psilocybin",
+     "url": "https://doi.org/10.64898/2026.10.06.757155",
+     "byline": "Vidushani Dhanawansa, Devon Stoliker, Leonardo Novelli … Levin Kuhlmann (6 authors) · bioRxiv · 16 Oct 2026",
+     "tag": "Preprint",
+     "summary": "In what the authors describe as the largest psilocybin EEG dataset to date (56 people with baseline recordings), source-level analysis showed that at rest psilocybin lowered alpha power, raised gamma-range power, increased alpha peak frequency and reduced alpha-band connectivity within and between higher-order control networks. Recordings during film viewing, guided meditation and music showed that structured sensory input attenuated or reversed the alpha connectivity changes, depending on the context.",
+     "why": "It shows that task and context change the psychedelic EEG signature, which matters whenever DMT recordings made with eyes closed are compared with recordings made in other conditions."
+    },
+    {
+     "title": "Psilocybin induces delayed and dynamic changes in human sleep neurophysiology: results from a randomized controlled trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-11333812/v1",
+     "byline": "Matthew J. Reid, Eli Weissman, Luis Luna Martinez … Frederick S. Barrett (8 authors) · Research Square · 17 Nov 2026",
+     "tag": "Preprint",
+     "summary": "In a placebo-controlled trial in 40 people with both depression and alcohol use disorder, home sleep EEG over three nights before and seven nights after psilocybin showed delayed, curvilinear changes in slow-wave activity and in sigma and beta power that reached their turning points three to four nights after dosing, together with longer and more efficient sleep in the first three nights."
+    },
+    {
+     "title": "Abnormal inferior parietal hub configuration during mindfulness following rumination in remitted depression",
+     "url": "https://doi.org/10.1017/S0033291726106126",
+     "byline": "Hairuo He, Kangning Li, Su Shu … Yumeng Ju (16 authors) · Psychological Medicine · 6 Nov 2026",
+     "summary": "In 51 people with remitted depression and 41 controls, the fMRI network centred on the left inferior parietal lobule reconfigured less efficiently in remitted depression when moving from rumination to mindfulness, and lower hub efficiency went with more rumination."
+    },
+    {
+     "title": "Brain systems supporting the narrative self and psychopathology",
+     "url": "https://doi.org/10.1016/j.biopsych.2026.10.026",
+     "byline": "Trevor Steward, Sarah M. Tashjian, Po-Han Kung … Ben J. Harrison (7 authors) · Biological Psychiatry · 31 Oct 2026",
+     "summary": "A review proposing the narrative self as a transdiagnostic level of explanation for psychopathology, with subcortical inputs from the basal forebrain, habenula and mediodorsal thalamus shaping default-mode activity, and salience, frontoparietal and hippocampal networks governing how self-beliefs are formed and updated."
+    },
+    {
+     "title": "Beyond psychedelic exceptionalism: how people combine meditation with psychoactive substances, and how this relates to well-being",
+     "url": "https://doi.org/10.1007/s00213-026-07179-5",
+     "byline": "Andreas Krabbe, Lena Lindström, Pilleriin Sikka … Jussi Jylkkä (4 authors) · Psychopharmacology · 17 Oct 2026",
+     "summary": "Among 1,391 people, alcohol (29%), cannabis (19%) and nicotine (16%) were far more often combined with meditation than classic psychedelics (6%), and psychedelic or cannabis use, with or without meditation, showed no consistent association with wellbeing."
+    },
+    {
+     "title": "Modelling vortex interactions reveals distinct patterns of brain reconfiguration following psilocybin and escitalopram",
+     "url": "https://doi.org/10.64898/2026.11.06.764626",
+     "byline": "Alvaro Acosta-Gordo, Paulina Clara Dagnino, Yonatan Sanz Perl … Gustavo Deco (8 authors, incl. David Nutt and Robin Carhart-Harris) · bioRxiv · 19 Nov 2026",
+     "tag": "Preprint",
+     "summary": "Re-modelling the fMRI from the Imperial trial of psilocybin against escitalopram, the authors found that psilocybin produced widespread increases in effective connectivity and reduced modularity whereas escitalopram did not, yet larger increases in brain turbulence went with greater symptom reduction under both drugs."
+    },
+    {
+     "title": "Reconsidering the psychotomimetic properties of LSD: connectome-based classification reveals partial overlap with first episode psychosis",
+     "url": "https://doi.org/10.21203/rs.3.rs-11539750/v1",
+     "byline": "Haley Maria Dourron, Manoj K. Doss, Jessica A. Turner … Peter S. Hendricks (17 authors, incl. Matthias Liechti and Robin Carhart-Harris) · Research Square · 18 Nov 2026",
+     "tag": "Preprint",
+     "summary": "Classifiers trained on resting-state connectivity showed partial overlap between acute LSD and medication-naive first-episode psychosis, mainly in connectivity involving the dorsal attention and sensorimotor networks."
+    },
+    {
+     "title": "Resting-state functional connectivity in naturalistic psychedelic users",
+     "url": "https://doi.org/10.64898/2026.12.02.770749",
+     "byline": "Karolina Finc, Iga Adamska-Stolarczyk, Aleksandra Domagalik … Michał Bola (5 authors) · bioRxiv · 3 Dec 2026",
+     "tag": "Preprint",
+     "summary": "Comparing 32 people who had used classic psychedelics at least ten times with 32 non-users, this preregistered analysis found moderately stronger connectivity of the amygdala, medial prefrontal cortex and posterior cingulate cortex with their targets in users, but no clear differences in large-scale networks."
+    },
+    {
+     "title": "Sustained antidepressant-like effects of psychedelics through 5-HT2AR-β-arrestin signaling",
+     "url": "https://doi.org/10.1038/s41593-026-02497-5",
+     "byline": "Licong He, Lingjie Tang, Dongmei Cao … Sheng Wang (17 authors) · Nature Neuroscience · 23 Oct 2026",
+     "tag": "Preclinical",
+     "summary": "In mice, repeated low doses of LSD or psilocybin followed by a high-dose challenge produced sustained antidepressant-like effects through 5-HT2A β-arrestin signalling, without detectable psychedelic-associated behavioural disruption in mice or macaques, which the authors present as a route to non-hallucinogenic therapies."
+    },
+    {
+     "title": "A multi-institutional investigation of psilocybin's effects on mouse behavior",
+     "url": "https://doi.org/10.1038/s41593-026-02500-z",
+     "byline": "Odilia D. Lu, Katrina White, Kendall B. Raymond … Robert C. Malenka (30 authors) · Nature Neuroscience · 2 Nov 2026",
+     "tag": "Preclinical",
+     "summary": "Five laboratories ran identical experiments with about 200 mice per experiment. Psilocybin reliably increased anxiety-related behaviour and reduced fear expression acutely, but its reported persisting effects did not replicate, with no reliable reduction in anxiety- or depression-like behaviour or improvement in fear extinction at 24 hours, and no change in social preference or social reward learning."
+    }
+   ]
+  },
+  {
+   "title": "Delivering psychedelic care",
+   "items": [
+    {
+     "title": "Participant experiences and recommendations for psychedelic clinical trials and future treatment delivery: a qualitative study with experts by experience",
+     "url": "https://doi.org/10.3389/fpsyt.2026.1682810",
+     "byline": "Mathieu Seynaeve, Leonie Schneider, Ian Roullier … James Rucker (10 authors) · Frontiers in Psychiatry · 14 Oct 2026",
+     "summary": "Four former trial participants from the Psychedelic Participant Advocacy Network, three of them from treatment-resistant depression studies of psilocybin or DMT, took part in focus groups and a workshop. They described trials as shaped by eligibility rules, randomisation, blinding and fixed schedules, extended set and setting to the trial itself (uncertainty about allocation, staff conduct, time-limited support and the end of the study), saw dosing as the start of a longer process of change, and described loss or frustration when studies ended. Their recommendations included clear communication, staff continuity, boundaries around touch, involving support networks and structured peer support after the study.",
+     "why": "It is participant-informed guidance that includes people from DMT trials and is very usable for anyone designing the next short-acting psychedelic study, although it rests on four people."
+    },
+    {
+     "title": "Learning through experience: a mixed-methods investigation of psilocybin experiential therapist training",
+     "url": "https://doi.org/10.1111/papt.70123",
+     "byline": "Georgia Ioakimidis-MacDougall, John Gardner, Paul Liknaitzky · Psychology and Psychotherapy · 4 Dec 2026",
+     "summary": "Fourteen mental-health professionals training to deliver psilocybin-assisted therapy took 25 mg psilocybin themselves with psychological support. They reported a deeper, embodied understanding of therapeutic processes and stronger empathy, attunement and emotion regulation, and no harms, but flagged two risks, namely transient destabilisation and the temptation to project their own experience onto clients in a way that narrows attunement.",
+     "why": "It speaks to a live question for anyone training facilitators, including in retreat settings. The sample is small and the outcomes self-reported."
+    },
+    {
+     "title": "Treatment expectation is associated with willingness to participate in a psychedelic clinical trial",
+     "url": "https://doi.org/10.1556/2054.2026.00498",
+     "byline": "Anna Paige Payton, Josie Flohr, Boris D. Heifets … Pilleriin Sikka (4 authors) · Journal of Psychedelic Studies · 21 Oct 2026",
+     "summary": "In a survey of 988 people with chronic pain, 235 of whom were followed up, openness and positive expectations went with willingness to join a psychedelic trial, and negative expectancy was the strongest and only independent predictor once everything was considered, suggesting that trials may over-recruit optimistic, risk-tolerant people."
+    },
+    {
+     "title": "French psychiatric caregivers' perceptions of psychedelics: a national survey",
+     "url": "https://doi.org/10.1016/j.encep.2026.06.015",
+     "byline": "Anne Buot, Jean-Del Burdairon, Luc Mallet … Lucie Berkovitch (6 authors) · L'Encéphale · 16 Oct 2026",
+     "summary": "Of 298 French mental-health professionals surveyed, 88% had heard of psychedelic research, 53% rated the therapeutic benefit-risk ratio as favourable and 61% considered recreational use dangerous, and a favourable view went with male gender, personal psychedelic experience and clinical experience with ketamine."
+    },
+    {
+     "title": "Integrating implementation science in psychedelic-assisted therapy research: translational research methods and design considerations",
+     "url": "https://doi.org/10.1007/s00213-026-07217-2",
+     "byline": "David M. Horton, Jacob S. Aday, John P. Donnelly … Christopher R. Nicholas (5 authors) · Psychopharmacology · 23 Nov 2026",
+     "summary": "The authors propose hybrid effectiveness-implementation designs, a two-arm effectiveness trial and a factorial optimisation trial, so that phase 2 to 4 psychedelic studies collect implementation data alongside efficacy."
+    }
+   ]
+  },
+  {
+   "title": "Reviews worth reading",
+   "items": [
+    {
+     "title": "From toad venom to drug development: the clinical pharmacology of mebufotenin (5-MeO-DMT) in treatment-resistant depression",
+     "url": "https://doi.org/10.1007/s40263-026-01346-0",
+     "byline": "Robert Likić, Igor Radanović, Deni Rkman … Geert Jan Groeneveld (6 authors) · CNS Drugs · 4 Nov 2026",
+     "summary": "This narrative review covers mebufotenin's clinical pharmacology up to August 2026. The drug has high affinity at 5-HT1A (Ki 3.0 nM) and markedly lower affinity at 5-HT2A, it is cleared mainly by monoamine oxidase A, and its metabolite bufotenine was below detection in the only human study to measure it. In the phase 2b trial of inhaled GH001, day-8 MADRS scores fell 15.5 points more than with placebo and 23 of 40 people were in remission against none on placebo, 20 of those 23 remained in remission at six months with retreatment as needed, the psychoactive phase lasted a median of 9 to 14 minutes, and 97.5% of patients were ready for discharge within an hour.",
+     "why": "It is the single most useful reference for the pharmacology behind your 5-MeO-DMT work, with the authors' own caveat that the evidence rests on one randomised trial without formal assessment of blinding."
+    },
+    {
+     "title": "Efficacy, safety, and tolerability of lysergic acid diethylamide for the treatment of depressive symptoms: a meta-analysis and systematic review",
+     "url": "https://doi.org/10.1177/02698811261488460",
+     "byline": "Andreea Chiorean, Helena K. Kim, Andrew Lustig … Muhammad Ishrat Husain (4 authors) · Journal of Psychopharmacology · 30 Oct 2026",
+     "summary": "Five randomised trials with 227 participants gave a moderate reduction in depressive symptoms with LSD (standardised mean difference −0.69), with three hospitalisations and one case of acute anxiety or delusions among the serious adverse events possibly related to the studies."
+    },
+    {
+     "title": "Effect of psychedelic therapies on sleep in psychiatric disorders: a systematic review and meta-analysis of randomized clinical trials",
+     "url": "https://doi.org/10.1177/02698811261508006",
+     "byline": "Gregory Dance, Stanley Wong, Terri Rodak … Muhammad Ishrat Husain (11 authors) · Journal of Psychopharmacology · 1 Dec 2026",
+     "summary": "Pooling previously unreported sleep items from eight randomised trials (292 participants) of psilocybin, ayahuasca or LSD showed a small improvement in sleep disturbance (Hedges' g = −0.27, low certainty), and the authors call for dedicated sleep measures in future trials."
+    },
+    {
+     "title": "Psychedelics and psychosis: a systematic review of recent-era studies (1984–2025)",
+     "url": "https://doi.org/10.1177/02698811261488575",
+     "byline": "José Augusto Silva Reis, Lara Zancaner Ueta, José Carlos Bouso … Rafael G. dos Santos (5 authors) · Journal of Psychopharmacology · 27 Oct 2026",
+     "summary": "Across 52 papers, population data showed no consistent link between lifetime psychedelic use and psychosis, controlled trials recorded one case of transient delusions, and 58% of case reports involved a personal or family psychiatric history, pointing to that history and to unsupervised use as the main risk factors."
+    },
+    {
+     "title": "A living systematic review, meta-analysis, and open data resource of trials of MDMA-assisted therapy for PTSD",
+     "url": "https://doi.org/10.1038/s41386-026-02575-z",
+     "byline": "Brooke L. Sevchik, S. Parker Singleton, Analiese Lahey … Theodore D. Satterthwaite (13 authors) · Neuropsychopharmacology · 11 Oct 2026",
+     "summary": "A living, open-data meta-analysis of six MAPS-sponsored trials (286 participants) found that MDMA-assisted therapy reduced PTSD symptoms more than control conditions (g = −0.71), with certainty rated low and expectancy and functional unblinding flagged as unresolved."
+    },
+    {
+     "title": "Cost-effectiveness of psychedelic-assisted therapies for depression and post-traumatic stress disorder: a systematic review",
+     "url": "https://doi.org/10.1016/j.psychres.2026.117596",
+     "byline": "Mohammad Veysi Sheikhrobat, Nasim Jaberi, Ahmad Tahmasebi-Ghorrabi … Monireh Shamsaei (4 authors) · Psychiatry Research · 13 Nov 2026",
+     "summary": "Seven economic evaluations found MDMA-assisted therapy for PTSD generally cost-effective in high-income countries, while the evidence for psilocybin in severe or treatment-resistant depression was limited and mixed."
+    },
+    {
+     "title": "Psychedelic treatment for headache disorders",
+     "url": "https://doi.org/10.1038/s41582-026-01285-w",
+     "byline": "Erik Zorrilla, Emmanuelle A. D. Schindler · Nature Reviews Neurology · 17 Nov 2026",
+     "summary": "A Perspective on psychedelics in headache medicine, where patient advocacy drove the renewed interest and trials in cluster headache and migraine support the efficacy and safety of psilocybin as a transitional treatment."
+    }
+   ]
+  },
+  {
+   "title": "New trials on ClinicalTrials.gov",
+   "note": "Registrations first posted between 12 October and 13 December that name a psychedelic, leaving out the three already in the sample issue.",
+   "items": [
+    {
+     "title": "Process-Centred MDMA-Assisted Couple Psychotherapy (PACT-MDMA) for post-traumatic stress disorder in first responders (NCT07944781)",
+     "url": "https://clinicaltrials.gov/study/NCT07944781",
+     "byline": "Sponsor-investigator Jeremie Richard · Phase 1 · 20 participants · first posted 18 Nov 2026",
+     "summary": "A feasibility study of couple therapy for first responders with PTSD in which both partners take MDMA under medical supervision in three of fourteen sessions, on the rationale that few treatments work directly on the relationship that PTSD strains.",
+     "why": "It is the closest thing on the registry to your couples work."
+    },
+    {
+     "title": "Safety, efficacy, and mechanisms of psilocybin-assisted Acceptance and Commitment Therapy (PACT) in treating major depressive disorder among veterans (NCT07895134)",
+     "url": "https://clinicaltrials.gov/study/NCT07895134",
+     "byline": "VA Office of Research and Development · Phase 2 · 150 participants · first posted 26 Oct 2026",
+     "summary": "A randomised trial of a single dose of psilocybin with a brief course of acceptance and commitment therapy in veterans with depression, designed to address limitations of earlier studies including the management of expectancy, which also lists modafinil, zolpidem and pimavanserin among its interventions."
+    },
+    {
+     "title": "Psilocybin for fear of cancer recurrence in early-stage breast cancer (NCT07909408)",
+     "url": "https://clinicaltrials.gov/study/NCT07909408",
+     "byline": "NYU Langone Health · Phase 2 · 100 participants · first posted 2 Nov 2026",
+     "summary": "A two-centre double-blind trial comparing 25 mg with 5 mg psilocybin as an active placebo, both with psychotherapy, for fear of recurrence, anxiety, depression and quality of life."
+    },
+    {
+     "title": "The impact of dose on the impairing, intoxicating, and abuse-related effects of psilocybin (NCT07877987)",
+     "url": "https://clinicaltrials.gov/study/NCT07877987",
+     "byline": "Johns Hopkins University · Phase 1 · 80 participants · first posted 16 Oct 2026",
+     "summary": "Compares psilocybin from 0 to 25 mg with an alcoholic drink giving a 0.08% blood alcohol level on subjective and behavioural impairment."
+    },
+    {
+     "title": "Ibogaine versus extended-release naltrexone with 12-month recovery support in opioid use disorder (NCT07871877)",
+     "url": "https://clinicaltrials.gov/study/NCT07871877",
+     "byline": "Sponsor Clive Michelsen · Phase 1/2a · 60 participants · first posted 13 Oct 2026",
+     "summary": "A single-site, double-dummy randomised comparison of oral ibogaine with injectable naltrexone, plus a recent-use cohort, with a year of digital and psychological recovery support."
+    },
+    {
+     "title": "Acute effects of a single dose of ayahuasca on cerebral metabolism in healthy volunteers: a PET study (NCT07893912)",
+     "url": "https://clinicaltrials.gov/study/NCT07893912",
+     "byline": "University of São Paulo · Early phase 1 · 15 participants · first posted 26 Oct 2026",
+     "summary": "An open-label PET study of brain metabolism after one dose of ayahuasca. The same group has also registered a randomised double-blind comparison of ayahuasca with esketamine on experimentally induced pain in 20 healthy volunteers (NCT07910838)."
+    },
+    {
+     "title": "Psilocybin for amblyopia: targeting critical periods in humans (PATCH; NCT07920081)",
+     "url": "https://clinicaltrials.gov/study/NCT07920081",
+     "byline": "Johns Hopkins University · Phase 1/2 · 24 participants · first posted 5 Nov 2026",
+     "summary": "Tests whether psilocybin at doses from 1 to 25 mg can make amblyopia therapy more effective in adults."
+    }
+   ]
+  }
+ ],
+ "footer": [
+  "This catch-up was built from papers that first appeared online between 12 October and 13 December 2026, found by searching PubMed, Europe PMC, OpenAlex, bioRxiv, medRxiv, arXiv and ClinicalTrials.gov, with extra PubMed checks on DMT and 5-MeO-DMT, depression trials, sexuality and relationships, the self and meditation, and the Centre for Psychedelic Research. Every summary comes from the paper's own abstract or registry record. Preprints have not been peer reviewed.",
+  "Reply to this email or tell Claude in chat to shape the weekly issues, which start on Monday 21 December.",
+  "Prepared by Claude for Tom Barba."
+ ]
+}
