@@ -22,8 +22,8 @@ Write and send this week's issue of Tom's Psychedelic Research Digest.
 
 8. **Build.** Save `digest/issues/<nnn>.json` in the sample's format, then `python3 digest/render_email.py digest/issues/<nnn>.json`.
 
-9. **Send.** Use Gmail send_message to `<RECIPIENT_EMAIL>`, subject `Psychedelic Research Digest #<n>: <2–3 short highlights>`, `htmlBody` = the rendered `.html`, `body` = the `.txt`.
+9. **Send.** Use Gmail send_message to `<RECIPIENT_EMAIL>`, subject `Psychedelic Research Digest #<n>: <2–3 short highlights>`, `htmlBody` = the full contents of the rendered `.html` copied exactly (print it in two halves with `head -c`/`tail -c` if the output is cut off). The plain-text `.txt` can go in `body` as well if the call allows the size.
 
-10. **Log and save.** Append a block to `sent-log.md` (format at the top of that file) with the send status, and one JSON line per item to `archive/items.jsonl` (`issue`, `issue_date`, `section`, `title`, `doi`, `url`, `venue`, `date`, `tag`). Then `git pull --rebase`, commit only the `digest/` changes (not `pipeline/out/`) and push to `main`. Never force-push.
+10. **Log and save.** Run `python3 digest/log_issue.py digest/issues/<nnn>.json "SENT <date> <time> UK to <RECIPIENT_EMAIL>" "<subject>"`, which appends the issue to `sent-log.md` and one line per item to `archive/items.jsonl`. Then `git pull --rebase`, commit only the `digest/` changes (not `pipeline/out/`) and push to `main`. Never force-push.
 
 11. **If something breaks.** Still send what you can, say in the email footer what was missing (e.g. a source that failed), and record the failure in the sent-log status line. If the email cannot be sent, save the issue to the repo anyway and log `EMAIL STATUS: FAILED: <reason>`.
