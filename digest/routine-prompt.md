@@ -1,0 +1,29 @@
+# Weekly run instructions
+
+This is the text the weekly scheduled task follows (the live copy, with the real recipient address, is stored in the scheduled task itself). Keep the two in step when either changes.
+
+---
+
+Write and send this week's issue of Tom's Psychedelic Research Digest.
+
+1. **Get the repo.** Attach `tommasobarba17/neurodynamics-digest` with push access (add_repo), clone it to `/home/claude/neurodynamics-digest`, and work in its `digest/` folder. Read `digest/brief.md` (the source of truth for interests, sections, format and tone), `digest/preferences.md` and `digest/sent-log.md`. Look at `digest/issues/000-sample.json` and the newest issue for the format.
+
+2. **Feedback.** Search Gmail for replies from Tom to previous digest emails in the last 8 days (subject contains "Psychedelic Research Digest"). Log each like/dislike signal in `preferences.md` (dated, append only) and write any change of scope into `brief.md` with a change-log line.
+
+3. **Window.** The previous Monday to Sunday (e.g. a run on Monday 21 Dec 2026 covers 14 to 20 Dec 2026). The issue number is one more than the newest `issues/<nnn>.json` (the sample is 000).
+
+4. **Database sweep.** `cd digest/pipeline && python3 fetch_candidates.py --start <Monday> --end <Sunday> --sources pubmed,europepmc,openalex,biorxiv,medrxiv,arxiv,clinicaltrials` with a timeout of at least 8 minutes (Europe PMC is slow). Check `out/<Sunday>/stats.json` for failures and rerun a failed source once with `--sources <name>`. Read `out/<Sunday>/candidates.md`, using `candidates.json` for full abstracts and author lists. Ignore obvious noise.
+
+5. **Gap check.** The sweep searches PubMed by entry date, so a major paper can slip through (the JAMA intranasal 5-MeO-DMT trial did in the first test). Run three or four PubMed searches restricted to the window by publication date: DMT/5-MeO-DMT/mebufotenin/ayahuasca; psilocybin or psychedelic trials in depression; psychedelics with sexual function, relationships or couples; and Centre for Psychedelic Research authors. Add anything important the sweep missed.
+
+6. **Choose and write.** Pick 12 to 20 items following the brief's priorities and sections, never repeating anything in `sent-log.md`. Write every summary from the paper's own abstract or registry record only, with the key numbers, and say plainly when something could not be checked. Add "Why it matters for you" tied to Tom's published work and broad interests, never to unpublished projects (the repo is public). British spelling, no em dashes, flowing prose.
+
+7. **Check.** Every link must resolve (`curl -sI` the DOI or registry URL). Every number in a summary must appear in its source. Remove anything that fails.
+
+8. **Build.** Save `digest/issues/<nnn>.json` in the sample's format, then `python3 digest/render_email.py digest/issues/<nnn>.json`.
+
+9. **Send.** Use Gmail send_message to `<RECIPIENT_EMAIL>`, subject `Psychedelic Research Digest #<n>: <2–3 short highlights>`, `htmlBody` = the rendered `.html`, `body` = the `.txt`.
+
+10. **Log and save.** Append a block to `sent-log.md` (format at the top of that file) with the send status, and one JSON line per item to `archive/items.jsonl` (`issue`, `issue_date`, `section`, `title`, `doi`, `url`, `venue`, `date`, `tag`). Then `git pull --rebase`, commit only the `digest/` changes (not `pipeline/out/`) and push to `main`. Never force-push.
+
+11. **If something breaks.** Still send what you can, say in the email footer what was missing (e.g. a source that failed), and record the failure in the sent-log status line. If the email cannot be sent, save the issue to the repo anyway and log `EMAIL STATUS: FAILED: <reason>`.

@@ -1,0 +1,577 @@
+{
+ "_about": "Search and scoring settings for Tom's weekly digest (adapted from Patrick Kleine's neurodynamics-digest pipeline, 16 Dec 2026). 'query' is a boolean search sent to PubMed, Europe PMC and (if openalex=true) OpenAlex; 'pubmed'/'europepmc' override it per source. 'keywords' are lowercase regexes used to score EVERY paper found (incl. bulk bioRxiv/medRxiv pulls). 'weight' = how much Tom cares (10 = most). Edit freely; no code changes needed. Do not rename the groups 'psychedelic_any' and 'psychedelic_imaging': the script refers to them by name.",
+ "psychedelic_terms": "(psychedelic OR psychedelics OR psilocybin OR psilocin OR LSD OR \"lysergic acid diethylamide\" OR DMT OR dimethyltryptamine OR \"5-MeO-DMT\" OR mebufotenin OR ayahuasca OR mescaline OR MDMA OR ibogaine OR \"serotonergic hallucinogen\" OR hallucinogen OR psychoplastogen)",
+ "imaging_terms": "(EEG OR electroencephalography OR MEG OR magnetoencephalography OR fMRI OR \"functional MRI\" OR \"functional magnetic resonance\" OR neuroimaging OR PET OR \"positron emission\" OR \"brain imaging\" OR \"event-related potential\")",
+ "groups": [
+  {
+   "name": "dmt_5meo",
+   "weight": 10,
+   "openalex": true,
+   "_why": "Tom's core area: short-acting psychedelics, N,N-DMT and 5-MeO-DMT, incl. ayahuasca and the clinical DMT/5-MeO-DMT programmes",
+   "query": "(dimethyltryptamine OR \"N,N-DMT\" OR \"5-MeO-DMT\" OR mebufotenin OR ayahuasca OR SPL026 OR SPL028 OR GH001 OR \"BPL-003\" OR CYB004 OR \"Bufo alvarius\" OR (DMT AND (psychedelic OR hallucinogen OR serotonergic OR \"5-HT2A\")))",
+   "keywords": [
+    "\\bdmt\\b",
+    "dimethyltryptamine",
+    "5-meo",
+    "mebufotenin",
+    "ayahuasca",
+    "spl026",
+    "spl028",
+    "gh001",
+    "bpl-?003",
+    "cyb004",
+    "bufo alvarius",
+    "bufotenin",
+    "short-acting psychedelic"
+   ]
+  },
+  {
+   "name": "psychedelic_depression",
+   "weight": 9,
+   "openalex": true,
+   "_why": "therapeutic use of psychedelics in depression",
+   "query": "{psychedelic_terms} AND (depression OR depressive OR \"major depressive disorder\" OR \"treatment-resistant\" OR antidepressant)",
+   "keywords": [
+    "depress",
+    "\\bmdd\\b",
+    "treatment[- ]resistant",
+    "\\btrd\\b",
+    "antidepress",
+    "anhedoni",
+    "madrs",
+    "hamilton depression|ham-?d\\b",
+    "\\bqids\\b"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "sexuality_relationships",
+   "weight": 9,
+   "openalex": true,
+   "_why": "psychedelics and sexual functioning, couples, romantic relationships and social connection",
+   "query": "{psychedelic_terms} AND (sexual OR sexuality OR libido OR couple OR couples OR romantic OR \"relationship satisfaction\" OR intimacy OR love OR attachment OR \"social connectedness\" OR empathy)",
+   "keywords": [
+    "sexual",
+    "sexuality",
+    "libido",
+    "erectile",
+    "orgasm",
+    "couples?\\b",
+    "romantic",
+    "relationship (satisfaction|quality|functioning)",
+    "intimacy",
+    "\\blove\\b",
+    "attachment (style|security|anxiety|avoidance)",
+    "partners?\\b",
+    "social connect",
+    "connectedness",
+    "empathy",
+    "prosocial"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "psychedelic_imaging",
+   "weight": 8,
+   "openalex": true,
+   "query": "{psychedelic_terms} AND {imaging_terms}",
+   "keywords": [],
+   "all_of": [
+    "psychedelic_any",
+    "@imaging"
+   ]
+  },
+  {
+   "name": "psychedelic_trials",
+   "weight": 8,
+   "openalex": true,
+   "_why": "clinical trials of psychedelics (design, results, blinding, controls)",
+   "query": "{psychedelic_terms} AND (randomized OR randomised OR \"placebo-controlled\" OR \"clinical trial\" OR \"phase 2\" OR \"phase II\" OR \"phase 3\" OR \"phase III\" OR \"open-label\")",
+   "keywords": [
+    "randomi[sz]ed",
+    "placebo[- ]controlled",
+    "phase (i{1,3}|[123])[ab]?\\b",
+    "clinical trial",
+    "open[- ]label",
+    "double[- ]blind",
+    "active (placebo|control)"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "mechanisms_experience",
+   "weight": 8,
+   "openalex": true,
+   "_why": "psychological mechanisms of psychedelic therapy and the acute experience",
+   "query": "{psychedelic_terms} AND (\"mystical experience\" OR \"ego dissolution\" OR \"emotional breakthrough\" OR insight OR \"psychological flexibility\" OR \"acute subjective\" OR \"therapeutic alliance\" OR expectancy OR \"set and setting\" OR mediator OR mediation)",
+   "keywords": [
+    "mystical",
+    "ego[- ]dissolution",
+    "emotional breakthrough",
+    "psychological (insight|flexibility)",
+    "\\binsight",
+    "acute (subjective|experience)",
+    "subjective (effects|experience)",
+    "therapeutic alliance",
+    "expectanc",
+    "set and setting",
+    "mediat(or|ion|ed)",
+    "unblinding|functional unblinding|blinding",
+    "rumination",
+    "self[- ]compassion",
+    "personality|neuroticism"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "psychedelic_any",
+   "weight": 7,
+   "openalex": true,
+   "query": "{psychedelic_terms}",
+   "keywords": [
+    "psychedelic",
+    "psilocybin",
+    "psilocin",
+    "\\blsd\\b",
+    "lysergic",
+    "\\bdmt\\b",
+    "dimethyltryptamine",
+    "5-meo",
+    "mebufotenin",
+    "ayahuasca",
+    "mescaline",
+    "\\bmdma\\b",
+    "ibogaine",
+    "hallucinogen",
+    "psychoplastogen",
+    "5-ht2a",
+    "comp360",
+    "mm120",
+    "non-hallucinogenic",
+    "nonhallucinogenic"
+   ]
+  },
+  {
+   "name": "wellbeing_naturalistic",
+   "weight": 7,
+   "openalex": true,
+   "_why": "wellbeing, healthy volunteers, naturalistic and retreat use",
+   "query": "{psychedelic_terms} AND (wellbeing OR well-being OR flourishing OR \"quality of life\" OR \"life satisfaction\" OR \"healthy volunteers\" OR naturalistic OR retreat OR ceremonial)",
+   "keywords": [
+    "well-?being",
+    "flourish",
+    "quality of life",
+    "life satisfaction",
+    "healthy (volunteers|participants|adults)",
+    "naturalistic",
+    "retreats?\\b",
+    "ceremon",
+    "prospective (survey|study|cohort)"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "safety_interactions",
+   "weight": 7,
+   "openalex": false,
+   "_why": "safety, adverse events, dosing, and interactions with SSRIs and other medication",
+   "query": "{psychedelic_terms} AND (SSRI OR \"selective serotonin reuptake\" OR antidepressant OR \"drug interaction\" OR \"adverse event\" OR \"adverse events\" OR safety OR pharmacokinetic OR tapering OR discontinuation)",
+   "keywords": [
+    "\\bssris?\\b",
+    "serotonin reuptake",
+    "drug[- ]drug interaction|drug interaction",
+    "co-?medicat|concomitant",
+    "taper|discontinu",
+    "adverse (event|effect)",
+    "safety",
+    "cardiovascular|blood pressure|\\bqtc?\\b",
+    "pharmacokinetic",
+    "dose[- ](finding|response|ranging)",
+    "persisting perception|\\bhppd\\b"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "long_term_outcomes",
+   "weight": 6,
+   "openalex": false,
+   "_why": "how long psychedelic treatment effects last; follow-ups and relapse",
+   "query": "{psychedelic_terms} AND (\"long-term\" OR \"follow-up\" OR durability OR persisting OR relapse)",
+   "keywords": [
+    "long[- ]term",
+    "follow[- ]?up",
+    "durab",
+    "persist(ing|ent|ence)",
+    "relapse",
+    "(6|12|24)[- ]months?"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "own_centre",
+   "weight": 6,
+   "openalex": false,
+   "pubmed": "\"Centre for Psychedelic Research\"[ad] OR \"Center for Psychedelic Research\"[ad] OR (\"Imperial College\"[ad] AND (psychedelic* OR psilocybin OR DMT OR LSD))",
+   "europepmc": "AFF:\"Centre for Psychedelic Research\" OR (AFF:\"Imperial College\" AND (psychedelic OR psilocybin OR DMT OR LSD))",
+   "keywords": [
+    "centre for psychedelic research"
+   ]
+  },
+  {
+   "name": "mdma_therapy",
+   "weight": 5,
+   "openalex": false,
+   "_why": "MDMA-assisted therapy (PTSD and beyond)",
+   "query": "MDMA AND (therapy OR \"assisted therapy\" OR PTSD OR \"post-traumatic\" OR trial)",
+   "keywords": [
+    "mdma[- ]assisted",
+    "\\bptsd\\b",
+    "post-?traumatic stress"
+   ],
+   "also_requires_re": "\\bmdma\\b|methylenedioxymethamphetamine|psychedel"
+  },
+  {
+   "name": "implementation_access",
+   "weight": 5,
+   "openalex": false,
+   "_why": "delivering psychedelic therapy in practice: regulation, access, training, cost, real-world services",
+   "query": "{psychedelic_terms} AND (implementation OR regulation OR \"cost-effectiveness\" OR \"health economics\" OR training OR facilitator OR therapist OR access OR policy OR rescheduling OR \"real-world\")",
+   "keywords": [
+    "implementation",
+    "regulat",
+    "cost[- ]effective",
+    "health econom",
+    "(therapist|facilitator) training",
+    "facilitators?\\b",
+    "\\baccess\\b",
+    "\\bpolicy\\b",
+    "reschedul",
+    "oregon|colorado|australia",
+    "real[- ]world"
+   ],
+   "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
+  },
+  {
+   "name": "eeg_dynamics",
+   "weight": 4,
+   "openalex": false,
+   "_why": "EEG/MEG measures Tom has used: complexity, entropy, spectral power, connectivity",
+   "query": "(EEG OR MEG OR electroencephalography OR magnetoencephalography) AND (\"Lempel-Ziv\" OR complexity OR entropy OR criticality OR microstate OR \"spectral power\" OR aperiodic OR \"functional connectivity\") AND (psychedelic OR ketamine OR consciousness OR \"altered state\" OR meditation OR depression)",
+   "keywords": [
+    "lempel",
+    "\\blzc?\\b",
+    "complexity",
+    "entropy",
+    "criticality",
+    "microstate",
+    "aperiodic",
+    "spectral power",
+    "alpha (power|oscillation)",
+    "functional connectivity"
+   ],
+   "require_imaging": true
+  },
+  {
+   "name": "ketamine_rapid",
+   "weight": 3,
+   "openalex": false,
+   "_why": "rapid-acting antidepressants as a comparison point for psychedelic therapy",
+   "query": "(ketamine OR esketamine) AND (depression OR depressive)",
+   "keywords": [
+    "ketamine",
+    "esketamine"
+   ],
+   "also_requires_re": "depress"
+  },
+  {
+   "name": "altered_states_nondrug",
+   "weight": 3,
+   "openalex": false,
+   "query": "(breathwork OR holotropic OR \"connected breathing\" OR meditation OR hypnosis OR \"altered state of consciousness\" OR \"altered states of consciousness\") AND (EEG OR fMRI OR wellbeing OR depression OR \"mystical experience\")",
+   "keywords": [
+    "breathwork",
+    "holotropic",
+    "connected breath",
+    "meditat",
+    "hypnosis",
+    "altered states? of consciousness"
+   ]
+  },
+  {
+   "name": "plasticity_nonhal",
+   "weight": 2,
+   "openalex": false,
+   "query": "(psychoplastogen OR \"non-hallucinogenic\" OR nonhallucinogenic OR neuroplasticity OR SV2A) AND (psychedelic OR \"5-HT2A\")",
+   "keywords": [
+    "plasticity",
+    "\\bbdnf\\b",
+    "sv2a",
+    "non-?hallucinogenic"
+   ],
+   "also_requires_re": "psychedelic|psilocybin|\\blsd\\b|\\bdmt\\b|5-ht2a|psychoplastogen"
+  },
+  {
+   "name": "preclinical_psychedelic",
+   "weight": 1,
+   "openalex": false,
+   "_why": "low priority: Tom works on human research",
+   "query": "{psychedelic_terms} AND (mice OR mouse OR rat OR rats OR rodent OR \"in vitro\" OR zebrafish)",
+   "keywords": [
+    "\\bmice\\b",
+    "\\bmouse\\b",
+    "\\brats?\\b",
+    "rodent",
+    "in vitro",
+    "zebrafish",
+    "organoid"
+   ],
+   "all_of": [
+    "psychedelic_any",
+    "@self"
+   ]
+  },
+  {
+   "name": "wildcard_top_journals",
+   "weight": 0,
+   "openalex": false,
+   "pubmed": "(\"Nature\"[ta] OR \"Science\"[ta] OR \"Nat Med\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"JAMA\"[ta] OR \"JAMA Psychiatry\"[ta] OR \"Nat Mental Health\"[ta] OR \"Am J Psychiatry\"[ta] OR \"Nat Hum Behav\"[ta]) AND (psychiatr* OR depression OR \"mental health\" OR consciousness OR brain)",
+   "europepmc": "(JOURNAL:\"Nature\" OR JOURNAL:\"Science\" OR JOURNAL:\"Nature medicine\" OR JOURNAL:\"Nature mental health\") AND (psychiatry OR depression OR \"mental health\" OR consciousness)",
+   "keywords": [],
+   "_why": "retrieval only; the venue bonus does the scoring"
+  },
+  {
+   "name": "reviews_core",
+   "weight": 0,
+   "openalex": false,
+   "reviews_only": true,
+   "pubmed": "(Review[pt] OR \"Systematic Review\"[pt] OR \"Meta-Analysis\"[pt]) AND (psychedelic* OR psilocybin OR LSD OR DMT OR dimethyltryptamine OR \"5-MeO-DMT\" OR ayahuasca OR MDMA OR ibogaine OR psychoplastogen*)",
+   "europepmc": "(PUB_TYPE:\"review\" OR PUB_TYPE:\"systematic-review\" OR PUB_TYPE:\"meta-analysis\") AND (psychedelic OR psilocybin OR LSD OR DMT OR dimethyltryptamine OR \"5-MeO-DMT\" OR ayahuasca OR MDMA OR ibogaine)",
+   "keywords": []
+  },
+  {
+   "name": "reviews_top_journals",
+   "weight": 0,
+   "openalex": false,
+   "reviews_only": true,
+   "pubmed": "\"Nat Rev Neurosci\"[ta] OR \"Trends Cogn Sci\"[ta] OR \"Nat Rev Psychol\"[ta] OR \"Nat Rev Drug Discov\"[ta] OR \"Pharmacol Rev\"[ta] OR (\"Lancet Psychiatry\"[ta] AND Review[pt]) OR (\"Mol Psychiatry\"[ta] AND Review[pt]) OR (\"World Psychiatry\"[ta] AND Review[pt])",
+   "keywords": []
+  }
+ ],
+ "named_researchers": {
+  "_note": "People whose papers Tom always wants to see. Matched against author lists; 'strict' = surname too common, so the full first name must match too. Edit freely.",
+  "people": [
+   {
+    "name": "Christopher Timmermann",
+    "surname": "Timmermann",
+    "first": "Christopher"
+   },
+   {
+    "name": "Robin Carhart-Harris",
+    "surname": "Carhart-Harris",
+    "first": "Robin"
+   },
+   {
+    "name": "David Erritzoe",
+    "surname": "Erritzoe",
+    "first": "David"
+   },
+   {
+    "name": "David Nutt",
+    "surname": "Nutt",
+    "first": "David",
+    "strict": true
+   },
+   {
+    "name": "Kate Godfrey",
+    "surname": "Godfrey",
+    "first": "Kate"
+   },
+   {
+    "name": "Leor Roseman",
+    "surname": "Roseman",
+    "first": "Leor"
+   },
+   {
+    "name": "Matthias Liechti",
+    "surname": "Liechti",
+    "first": "Matthias"
+   },
+   {
+    "name": "Frederick Barrett",
+    "surname": "Barrett",
+    "first": "Frederick",
+    "strict": true
+   },
+   {
+    "name": "Gitte Knudsen",
+    "surname": "Knudsen",
+    "first": "Gitte",
+    "strict": true
+   },
+   {
+    "name": "Malin Uthaug",
+    "surname": "Uthaug",
+    "first": "Malin"
+   },
+   {
+    "name": "Alan Davis",
+    "surname": "Davis",
+    "first": "Alan",
+    "strict": true
+   }
+  ],
+  "weight": 5
+ },
+ "modality_bonus": {
+  "eeg": 2.0,
+  "fmri": 1.0,
+  "other": 0.5,
+  "eeg_re": "\\beeg\\b|electroencephalog|\\bmeg\\b|magnetoencephalog|\\berps?\\b|event-related potential|intracranial|\\becog\\b",
+  "fmri_re": "fmri|functional mri|functional magnetic resonance|bold signal|resting[- ]state network|functional connectivity",
+  "other_re": "\\bpet\\b|positron emission|diffusion mri|\\bdti\\b|neuroimaging"
+ },
+ "venues": {
+  "tier1": [
+   "nature",
+   "science",
+   "cell",
+   "neuron",
+   "nature neuroscience",
+   "nature human behaviour",
+   "nature medicine",
+   "new england journal of medicine",
+   "the lancet",
+   "lancet",
+   "the lancet psychiatry",
+   "jama",
+   "jama psychiatry",
+   "nature mental health",
+   "american journal of psychiatry",
+   "world psychiatry"
+  ],
+  "tier2": [
+   "proceedings of the national academy of sciences",
+   "pnas",
+   "elife",
+   "nature communications",
+   "science advances",
+   "molecular psychiatry",
+   "biological psychiatry",
+   "neuropsychopharmacology",
+   "journal of psychopharmacology",
+   "psychopharmacology",
+   "acs pharmacology & translational science",
+   "psychological medicine",
+   "translational psychiatry",
+   "the british journal of psychiatry",
+   "british journal of psychiatry",
+   "eclinicalmedicine",
+   "journal of affective disorders",
+   "neuroscience & biobehavioral reviews",
+   "neuroscience and biobehavioral reviews",
+   "neuroimage",
+   "human brain mapping",
+   "communications biology",
+   "scientific reports",
+   "journal of psychedelic studies",
+   "psychedelic medicine"
+  ],
+  "tier1_bonus": 1.5,
+  "tier2_bonus": 0.75,
+  "_comment": "Small tie-breaker only, not impact-factor weighting. Set both to 0 to disable."
+ },
+ "bulk_sources": {
+  "biorxiv_categories": [
+   "neuroscience",
+   "pharmacology_and_toxicology"
+  ],
+  "medrxiv_categories": [
+   "psychiatry_and_clinical_psychology",
+   "neurology",
+   "addiction_medicine"
+  ],
+  "arxiv_categories": [
+   "q-bio.NC"
+  ],
+  "min_keyword_score": 4.0,
+  "_note": "Bulk sources return EVERYTHING posted in the window; records below min_keyword_score are dropped before ranking."
+ },
+ "clinicaltrials_terms": [
+  "psilocybin",
+  "psychedelic",
+  "LSD",
+  "lysergic",
+  "5-MeO-DMT",
+  "mebufotenin",
+  "dimethyltryptamine",
+  "DMT",
+  "ayahuasca",
+  "MDMA",
+  "ibogaine",
+  "mescaline",
+  "COMP360",
+  "psilocin",
+  "GH001",
+  "BPL-003",
+  "SPL026",
+  "CYB004",
+  "MM120",
+  "CYB003"
+ ],
+ "scoring": {
+  "tfidf_archive_weight": 4.0,
+  "liked_weight": 10.0,
+  "disliked_weight": -6.0,
+  "biorxiv_top20_bonus": 3.0,
+  "biorxiv_top100_bonus": 1.5,
+  "no_abstract_penalty": -1.5,
+  "top_n": 50,
+  "reviews_top_n": 12,
+  "group_decay": [
+   1.0,
+   0.5,
+   0.3,
+   0.2
+  ],
+  "repository_penalty": -8,
+  "repository_venues": [
+   "zenodo",
+   "figshare",
+   "osf preprints",
+   "open science framework",
+   "preprints.org",
+   "qeios",
+   "authorea",
+   "mendeley data",
+   "digital repository",
+   "dryad",
+   "dataverse",
+   "research data",
+   "data repository",
+   "psychology archives",
+   "researchgate"
+  ],
+  "stale_pubdate_days": 60,
+  "stale_penalty": -1.5,
+  "modality_abstract_factor": 0.6,
+  "engineering_penalty": -4.0,
+  "engineering_re": "emotion recognition|motor imagery|brain[- ]computer interface|\\bbci\\b|seizure (detection|prediction|forecast)|sleep stag(e|ing) (classification|scoring)|driver|fatigue detection|(deep|machine) learning (model|framework|network) for|classification accuracy|foundation model|transformer (network|model)|convolutional neural|wearable|artifact removal|graphene|nanogenerator|triboelectric|hydrogel electrode"
+ },
+ "_group_rules": "A group counts if one of its 'keywords' matches the title/abstract (title = full weight, abstract only = 0.6x), or if the paper was returned by that group's search (0.6x). 'require_imaging' = also needs an EEG/MEG/fMRI/PET-type word; 'all_of' = all listed groups must match ('@imaging' imaging word, '@self' this group's own keywords); 'also_requires_re' = an extra regex that must match. reviews_only groups only feed the separate reviews list.",
+ "keyword_negations": {
+  "_comment": "if a keyword's match is only explained by a non-psychedelic usage, ignore it",
+  "\\bdmt\\b": "disease[- ]modifying|\\bdmts\\b|dance[/ -]?movement|movement therapy|terephthalate",
+  "\\blsd\\b": "least significant difference"
+ },
+ "current_analyses": {
+  "_comment": "Extra boost for Tom's current priorities. Title hit = full, abstract hit = 0.6x.",
+  "bonus": 3.0,
+  "groups": [
+   "dmt_5meo",
+   "sexuality_relationships",
+   "mechanisms_experience",
+   "safety_interactions",
+   "long_term_outcomes"
+  ]
+ }
+}

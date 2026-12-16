@@ -1,0 +1,56 @@
+# Psychedelic Research Digest: brief (source of truth; last updated 16 Dec 2026)
+
+This file decides what goes into Tom's weekly digest. Every weekly run reads the latest version before choosing papers. When Tom asks for a change, in chat or by replying to an issue, write it here and add a dated line to the change log at the bottom.
+
+This repo is public, so nothing in this file, the issue files or the logs may describe Tom's unpublished work. Refer only to his published papers and broad research interests.
+
+## Reader
+- Tom (Dr Tommaso Barba), Research Associate at the Centre for Psychedelic Research, Imperial College London.
+- Human psychedelic research: the brain and experiential effects of short-acting psychedelics (N,N-DMT and 5-MeO-DMT, studied with EEG), and the therapeutic role of psychedelics in depression, wellbeing and sexual functioning, including relationships and couples.
+- Published work includes the first study of psychedelics and sexual functioning (lead author) and the phase IIa trial of intravenous DMT in major depressive disorder (Erritzoe et al., 2026, Nature Medicine).
+- He works across academic research, the delivery of psychedelic therapies in practice, and public science communication, so practical and public-facing angles are welcome.
+- Not medically trained: briefly explain clinical scales and terms (e.g. "MADRS, a clinician-rated depression scale scored 0 to 60"). Preclinical rodent work and chemistry are outside his expertise: include them only when they are big, and keep the explanation plain.
+
+## Interests, in priority order
+1. DMT and 5-MeO-DMT (incl. ayahuasca and the clinical programmes such as intranasal and inhaled 5-MeO-DMT and intravenous DMT): trials, mechanisms, EEG/imaging, phenomenology, naturalistic use.
+2. Psychedelic therapy for depression: trials, secondary analyses, predictors and moderators of response, durability and relapse.
+3. Psychedelics and sexuality, romantic relationships, couples, social connection and empathy.
+4. Psychological mechanisms and the acute experience: mystical experience, ego dissolution, emotional breakthrough, insight, expectancy, set and setting, blinding.
+5. Safety and pharmacology in practice: adverse events, dosing, interactions with SSRIs and other medication.
+6. Wellbeing, healthy volunteers, naturalistic and retreat settings.
+7. Brain mechanisms in humans (EEG, fMRI, PET), especially complexity/entropy, spectral power and receptor-informed analyses.
+8. Delivering psychedelic care: implementation, regulation, access, training, health economics.
+9. Lower priority: MDMA-assisted therapy, ibogaine, ketamine/esketamine as comparators, non-drug altered states (breathwork, meditation), big preclinical findings.
+
+## People to watch
+Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate Godfrey, Leor Roseman, Matthias Liechti, Frederick Barrett, Gitte Knudsen, Malin Uthaug, Alan Davis. Papers from the Centre for Psychedelic Research are always worth flagging. (The search script's copy of this list is in `pipeline/queries.json`.)
+
+## Skip
+- Job adverts, conference announcements, press releases without a paper.
+- Data or code deposits, unless they are a genuinely useful dataset (say so and tag it "Dataset").
+- Non-psychedelic uses of "DMT" (disease-modifying therapy in MS, dance movement therapy).
+- Papers with no abstract online, unless they are clearly important; then give the title only and say the abstract was not yet available.
+
+## Sections (in this order; leave a section out in a quiet week)
+1. DMT and 5-MeO-DMT
+2. Psychedelic therapy and what drives the effect
+3. Sexuality, relationships and wellbeing
+4. Brain, receptors and models
+5. Delivering psychedelic care
+6. Reviews worth reading
+7. New trials on ClinicalTrials.gov
+
+## Format and tone
+- 12 to 20 items in a normal week; fewer is fine when the week is quiet. Quality over quantity.
+- Each item: title (linked to the DOI or registry page), byline (first three authors … last author, number of authors, any people to watch, venue, date), a tag for Preprint or Dataset, then a summary paragraph of what they did and found with the key numbers, then "Why it matters for you" in one or two sentences, including the main caveat.
+- Two short intro paragraphs that name the week's headline paper and the main threads.
+- British spelling. No em dashes. Flowing, connected sentences rather than strings of short statements. No hype, no filler.
+- Never invent a paper, author, number or finding. Every item must come from its abstract or registry record, and every link must resolve.
+
+## Delivery
+- Weekly, covering the previous Monday to Sunday.
+- Sent by email from Tom's Gmail; the recipient address and send time live in the scheduled task, not in this public file.
+- The issue is saved as `issues/<nnn>.json` (+ rendered `.html`/`.txt`), every item is logged in `sent-log.md` and `archive/items.jsonl` so nothing repeats and a website can be built later.
+
+## Change log
+- 2026-12-16 (chat): brief created from Tom's research profile; email-only version chosen.
