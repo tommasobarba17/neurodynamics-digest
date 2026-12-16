@@ -16,7 +16,7 @@ Write and send this week's issue of Tom's Psychedelic Research Digest.
 
 5. **Gap check.** The sweep searches PubMed by entry date, so a major paper can slip through (the JAMA intranasal 5-MeO-DMT trial did in the first test). Run three or four PubMed searches restricted to the window by publication date: DMT/5-MeO-DMT/mebufotenin/ayahuasca; psilocybin or psychedelic trials in depression; psychedelics with sexual function, relationships or couples; and Centre for Psychedelic Research authors. Add anything important the sweep missed.
 
-6. **Choose and write.** Pick 12 to 20 items following the brief's priorities and sections, never repeating anything in `sent-log.md`. Write every summary from the paper's own abstract or registry record only, with the key numbers, and say plainly when something could not be checked. Add "Why it matters for you" tied to Tom's published work and broad interests, never to unpublished projects (the repo is public). British spelling, no em dashes, flowing prose.
+6. **Choose and write.** Pick 15 to 20 items (fewer in a quiet week) following the brief's priorities and sections, never repeating anything in `sent-log.md`. Write every summary from the paper's own abstract or registry record only, with the key numbers, and say plainly when something could not be checked. Add "Why it matters for you" tied to Tom's published work and broad interests, never to unpublished projects (the repo is public). British spelling, no em dashes, flowing prose.
 
 7. **Check.** Every link must resolve (`curl -sI` the DOI or registry URL). Every number in a summary must appear in its source. Remove anything that fails.
 

@@ -41,16 +41,17 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 7. New trials on ClinicalTrials.gov
 
 ## Format and tone
-- 12 to 20 items in a normal week; fewer is fine when the week is quiet. Quality over quantity.
+- 15 to 20 items in a normal week (Tom chose this length on 16 Dec 2026); fewer is fine when the week is quiet. Quality over quantity.
 - Each item: title (linked to the DOI or registry page), byline (first three authors … last author, number of authors, any people to watch, venue, date), a tag for Preprint or Dataset, then a summary paragraph of what they did and found with the key numbers, then "Why it matters for you" in one or two sentences, including the main caveat.
 - Two short intro paragraphs that name the week's headline paper and the main threads.
 - British spelling. No em dashes. Flowing, connected sentences rather than strings of short statements. No hype, no filler.
 - Never invent a paper, author, number or finding. Every item must come from its abstract or registry record, and every link must resolve.
 
 ## Delivery
-- Weekly, covering the previous Monday to Sunday.
+- Weekly, arriving Monday morning (about 07:30 UK time) and covering the previous Monday to Sunday. Sent automatically, not as a draft.
 - Sent by email from Tom's Gmail; the recipient address and send time live in the scheduled task, not in this public file.
 - The issue is saved as `issues/<nnn>.json` (+ rendered `.html`/`.txt`), every item is logged in `sent-log.md` and `archive/items.jsonl` so nothing repeats and a website can be built later.
 
 ## Change log
 - 2026-12-16 (chat): brief created from Tom's research profile; email-only version chosen.
+- 2026-12-16 (chat): Tom chose Monday-morning delivery, automatic sending to his Imperial address, and 15 to 20 items a week.
