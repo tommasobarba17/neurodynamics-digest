@@ -1,18 +1,12 @@
 Psychedelic Research Digest · Issue 000 (sample)
-Intranasal 5-MeO-DMT clears a phase 2b in JAMA, and DMT is set against LSD and breathwork
+DMT is set against LSD and against breathwork, and repeated low-dose 5-MeO-DMT is piloted
 Sample issue prepared Wednesday 16 December 2026, covering papers that appeared 7 to 13 December 2026
 
-The biggest paper of the week sits right on your patch. A 193-person phase 2b trial in JAMA found that a single intranasal dose of mebufotenin (5-MeO-DMT) lowered depression scores in treatment-resistant depression for at least eight weeks, with most participants ready to go home within two hours. Short-acting tryptamines also turned up in a head-to-head comparison of inhaled DMT with oral LSD, an EEG study that links the DMT state to breathwork, and a small placebo-controlled pilot of repeated low-dose sublingual 5-MeO-DMT.
+Short-acting tryptamines had a busy week. Inhaled DMT was set against oral LSD in a cross-study comparison of the experience, an EEG study found a small but shared neural signature between the DMT state and breathwork, and a placebo-controlled pilot tested repeated low-dose sublingual 5-MeO-DMT in older adults with depressive and anxiety symptoms.
 
 Elsewhere, several papers ask what the acute experience contributes to outcome, from the two dimensions of the psilocybin experience that tracked depression scores in a UK feasibility trial to an argument in the British Journal of Psychiatry that trials should work with expectancy rather than try to minimise it. A newly registered trial at Sant Pau in Barcelona will put that question to a direct test by pairing psilocybin with a drug that blocks the 5-HT2A receptor.
 
 1. DMT AND 5-MEO-DMT
-
-Single intranasal administration of the psychedelic mebufotenin for treatment-resistant depression: a randomized clinical trial
-David Feifel, Mathieu Seynaeve, Wieslaw Jerzy Cubala … Robert Conley (15 authors, several from AtaiBeckley) · JAMA · 8 Dec 2026
-https://doi.org/10.1001/jama.2026.18380
-In this double-blind phase 2b trial at 38 sites, 193 adults whose depression had not responded to two to five antidepressants received one intranasal dose of mebufotenin benzoate at 8 mg, 12 mg or a 0.3 mg low-dose comparator, alongside psychological support. On the MADRS (the clinician-rated Montgomery-Åsberg depression scale, scored 0 to 60), scores at day 29 fell by 11.1 points with 12 mg against 5.5 with 0.3 mg (difference −5.3, p = .003), and 8 mg did at least as well (difference −6.2), with both doses separating from the comparator at every visit from day 2 to day 57. Remission at day 29 was 26%, 18% and 8% for 8, 12 and 0.3 mg. Side effects were common in every arm, but 99.7% were mild or moderate, and 85% (8 mg) and 78% (12 mg) of participants were ready for discharge within two hours.
-Why it matters for you. This is a multi-site controlled trial of a short-acting tryptamine in a top general-medical journal, and the authors make the under-two-hour discharge their central practical argument against psilocybin's day-long sessions, which is the same case that runs through the DMT programmes. Two details deserve a close read, namely that 8 mg did at least as well as 12 mg, so there is no clear dose-response, and that the comparator is a low dose of the same drug rather than an inert placebo, which matters for how the blinding is judged.
 
 Low-dose sublingual 5-MeO-DMT for anxiety- and mood-related symptoms: a randomized, double-blind, placebo-controlled pilot trial [Preprint]
 María Beatriz Bistué Millón, Laura Noguera, Paula Arellano … Martín Alejandro Bruno (24 authors) · Research Square · 10 Dec 2026
@@ -31,12 +25,6 @@ Evan Lewis-Healey, Tomás Ariel D'Amelio, Guy Fincham … Tristan A. Bekinschtei
 https://doi.org/10.64898/2026.12.08.772223
 Using Temporal Experience Tracing to follow the experience moment by moment alongside EEG, the authors compared inhaled freebase DMT with high-ventilation breathwork in two separate datasets. Both produced two clusters of experience, one of them psychedelic-like, and the clusters were distinct in the EEG, with permutation entropy the most consistent predictor of the psychedelic-like state. A classifier trained on one dataset decoded the other slightly but significantly above chance (AUC about 0.55).
 Why it matters for you. An EEG entropy measure that carries across a drug and a non-drug induction is close to your own DMT EEG work, and cross-decoding gives a concrete test of the claim that breathwork reaches a similar state. The AUC makes plain that the shared signal is small.
-
-Neural and subjective effects of inhaled DMT in natural settings [Dataset]
-Carla Pallavicini, Federico Cavanna, Federico Zambelan … Enzo Tagliazucchi (9 authors, incl. Robin Carhart-Harris and Christopher Timmermann) · NEMAR · 8 Dec 2026
-https://doi.org/10.82901/nemar.nm001094
-Raw 24-channel EEG from 35 people taking inhaled DMT in natural settings, together with eyes-open and eyes-closed resting recordings and psychometric scales, has been released in BIDS format on NEMAR. It is a conversion of a dataset previously released on Zenodo.
-Why it matters for you. A ready-to-use naturalistic DMT EEG dataset in a standard format, which could serve for replication or as a comparison set against lab-based DMT recordings.
 
 Closed eyes, open vision: ayahuasca-induced alpha-band functional brain networks correlate with visual and mystical experiences
 Thaise G. L. de O. Toutain, Isabel Wießner, José García Vivas Miranda … Dráulio Barros de Araújo (10 authors) · Journal of Psychiatric Research · 10 Dec 2026
@@ -81,7 +69,7 @@ https://doi.org/10.64898/2026.11.30.26369328
 This is a post-hoc analysis of an earlier open-label study in which veterans with traumatic brain injury received ibogaine together with magnesium to reduce cardiac risk. In the 15 who also had alcohol use disorder, drinking days fell at one month and stayed lower in the 11 followed up to 12 months. Spectral dynamic causal modelling of resting fMRI showed an acute rise in the excitability of the ventromedial prefrontal cortex and nucleus accumbens, and at one month a more self-inhibited anterior insula whose change tracked the drop in drinking.
 Why it matters for you. Ibogaine combined with effective-connectivity modelling in a clinical sample is unusual, and the time-dependent circuit account is a useful template for post-acute imaging analyses. With no control group and 15 participants, the brain-behaviour link is tentative.
 
-3. BRAIN, RECEPTORS AND MODELS
+3. BRAIN, SELF AND MEDITATION
 
 Acute effects of psilocybin on serotonin-enriched functional connectivity in the human brain [Preprint]
 Yifan Du, Guilai Zhan, Li Bao … Zhipeng Cao (8 authors) · bioRxiv · 9 Dec 2026
@@ -100,6 +88,12 @@ Hugo M. Martin, Rodrigo Cofré, Alain Destexhe · Scientific Reports · 8 Dec 20
 https://doi.org/10.1038/s41598-026-67805-2
 The authors build a biophysical mean-field model that maps the brain-wide distribution of 5-HT2A receptors and simulates receptor activation as a reduction in leak potassium conductance. The simulated psychedelic state shows asynchronous irregular activity, higher firing rates, reduced alpha power and higher Lempel-Ziv complexity, while the Perturbational Complexity Index does not rise significantly, reproducing the empirical dissociation between spontaneous and perturbational complexity.
 Why it matters for you. It offers a mechanistic route from a single receptor-level change to two standard psychedelic EEG signatures, alpha suppression and raised Lempel-Ziv complexity, which is helpful framing when interpreting DMT EEG findings.
+
+Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation
+Rosalind G. McAlpine, Abbi Major, Doug Kraft … Matthew D. Sacchet (9 authors) · Frontiers in Psychology · 11 Dec 2026
+https://doi.org/10.3389/fpsyg.2026.2022505
+The authors describe DIPP-MEDITATE, a 21-day self-guided loving-kindness course built to prepare healthy volunteers for a supervised psilocybin session as one arm of a randomised feasibility trial. It directs warmth to oneself in the first week, to other people in the second and in all directions in the third, alongside a fixed sequence of steps for returning from distraction and a short vocabulary for describing experience. When they checked the 21 recordings against the plan, each objective had been taught in the intended week, but no session asked learners to practise without narration or music. No participant data are reported.
+Why it matters for you. It is a concrete preparation protocol that links meditation training to psychedelic dosing and could be borrowed for structured preparation in a trial. The authors say that they developed or teach parts of the method and that it has not been evaluated independently.
 
 4. DELIVERING PSYCHEDELIC CARE
 

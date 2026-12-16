@@ -18,16 +18,16 @@ This repo is public, so nothing in this file, the issue files or the logs may de
 4. Psychological mechanisms and the acute experience: mystical experience, ego dissolution, emotional breakthrough, insight, expectancy, set and setting, blinding.
 5. Safety and pharmacology in practice: adverse events, dosing, interactions with SSRIs and other medication.
 6. Wellbeing, healthy volunteers, naturalistic and retreat settings.
-7. Brain mechanisms in humans (EEG, fMRI, PET), especially complexity/entropy, spectral power and receptor-informed analyses.
+7. Brain mechanisms in humans (EEG, fMRI, PET), especially complexity/entropy, spectral power and receptor-informed analyses, plus neuroimaging of the self (sense of self, self-referential processing, ego dissolution) and of meditation and related non-drug altered states such as breathwork and hypnosis, with or without psychedelics. Include one to three of these each week when good ones appear.
 8. Delivering psychedelic care: implementation, regulation, access, training, health economics.
-9. Lower priority: MDMA-assisted therapy, ibogaine, ketamine/esketamine as comparators, non-drug altered states (breathwork, meditation), big preclinical findings.
+9. Lower priority: MDMA-assisted therapy, ibogaine, ketamine/esketamine as comparators, big preclinical findings.
 
 ## People to watch
 Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate Godfrey, Leor Roseman, Matthias Liechti, Frederick Barrett, Gitte Knudsen, Malin Uthaug, Alan Davis. Papers from the Centre for Psychedelic Research are always worth flagging. (The search script's copy of this list is in `pipeline/queries.json`.)
 
 ## Skip
 - Job adverts, conference announcements, press releases without a paper.
-- Data or code deposits, unless they are a genuinely useful dataset (say so and tag it "Dataset").
+- Datasets and data or code deposits: papers only for now (Tom, 16 Dec 2026); datasets may be added later.
 - Non-psychedelic uses of "DMT" (disease-modifying therapy in MS, dance movement therapy).
 - Papers with no abstract online, unless they are clearly important; then give the title only and say the abstract was not yet available.
 
@@ -35,7 +35,7 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 1. DMT and 5-MeO-DMT
 2. Psychedelic therapy and what drives the effect
 3. Sexuality, relationships and wellbeing
-4. Brain, receptors and models
+4. Brain, self and meditation
 5. Delivering psychedelic care
 6. Reviews worth reading
 7. New trials on ClinicalTrials.gov
@@ -45,6 +45,7 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 - Each item: title (linked to the DOI or registry page), byline (first three authors … last author, number of authors, any people to watch, venue, date), a tag for Preprint or Dataset, then a summary paragraph of what they did and found with the key numbers, then "Why it matters for you" in one or two sentences, including the main caveat.
 - Two short intro paragraphs that name the week's headline paper and the main threads.
 - British spelling. No em dashes. Flowing, connected sentences rather than strings of short statements. No hype, no filler.
+- Only papers first published online during the window, or up to 14 days before it if they were indexed late and have not been sent. A print-issue date is not the publication date: journals such as JAMA print papers weeks after they appear online, so check the first-online date (Crossref `created` or `published-online`, or Europe PMC `firstIndexDate`, whichever is earliest) and drop anything older.
 - Never invent a paper, author, number or finding. Every item must come from its abstract or registry record, and every link must resolve.
 
 ## Delivery
@@ -54,4 +55,5 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 
 ## Change log
 - 2026-12-16 (chat): brief created from Tom's research profile; email-only version chosen.
+- 2026-12-16 (chat): Tom asked for papers only (no datasets for now), for neuroimaging of the self and meditation to be added, and pointed out that the sample's JAMA mebufotenin trial had been online since late October, which led to the first-online date rule.
 - 2026-12-16 (chat): Tom chose Monday-morning delivery, automatic sending to his Imperial address, and 15 to 20 items a week.

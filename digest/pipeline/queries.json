@@ -208,6 +208,31 @@
    "also_requires_re": "psychedel|psilocyb|psilocin|\\blsd\\b|lysergic|\\bdmt\\b|dimethyltryptamine|5-meo|mebufotenin|ayahuasca|mescaline|\\bmdma\\b|ibogaine|hallucinogen|psychoplastogen"
   },
   {
+   "name": "self_meditation",
+   "weight": 7,
+   "openalex": true,
+   "_why": "neuroimaging of the self and of meditation and related non-drug altered states, with or without psychedelics (Tom, 16 Dec 2026)",
+   "query": "(\"sense of self\" OR selfhood OR \"self-referential\" OR \"self-processing\" OR \"minimal self\" OR \"bodily self\" OR \"self-consciousness\" OR \"ego dissolution\" OR meditation OR meditators OR mindfulness OR \"non-dual\" OR nondual OR jhana OR contemplative OR \"loving-kindness\") AND (EEG OR MEG OR fMRI OR neuroimaging OR \"brain network\" OR \"default mode\")",
+   "keywords": [
+    "sense of self",
+    "selfhood",
+    "self-referential",
+    "self[- ]processing",
+    "minimal self",
+    "bodily self",
+    "self[- ]consciousness",
+    "self[- ]other",
+    "ego[- ]dissolution",
+    "meditat",
+    "mindfulness",
+    "non-?dual",
+    "jhana",
+    "contemplative",
+    "loving[- ]kindness"
+   ],
+   "require_imaging": true
+  },
+  {
    "name": "own_centre",
    "weight": 6,
    "openalex": false,
@@ -285,7 +310,7 @@
   },
   {
    "name": "altered_states_nondrug",
-   "weight": 3,
+   "weight": 5,
    "openalex": false,
    "query": "(breathwork OR holotropic OR \"connected breathing\" OR meditation OR hypnosis OR \"altered state of consciousness\" OR \"altered states of consciousness\") AND (EEG OR fMRI OR wellbeing OR depression OR \"mystical experience\")",
    "keywords": [
@@ -295,7 +320,8 @@
     "meditat",
     "hypnosis",
     "altered states? of consciousness"
-   ]
+   ],
+   "_why": "breathwork, hypnosis and other non-drug altered states (raised from 3 to 5 on 16 Dec 2026)"
   },
   {
    "name": "plasticity_nonhal",
