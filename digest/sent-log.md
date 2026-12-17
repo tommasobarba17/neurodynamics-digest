@@ -98,3 +98,12 @@ EMAIL STATUS: SENT Wed 16 Dec 2026 ~18:05 UK from tommasobarba17@gmail.com to tb
 - [Catch-up] Ibogaine versus extended-release naltrexone with 12-month recovery support in opioid use disorder (NCT07871877) (60 participants, first posted 13 Oct 2026). https://clinicaltrials.gov/study/NCT07871877
 - [Catch-up] Acute effects of a single dose of ayahuasca on cerebral metabolism in healthy volunteers: a PET study (NCT07893912) (15 participants, first posted 26 Oct 2026). https://clinicaltrials.gov/study/NCT07893912
 - [Catch-up] Psilocybin for amblyopia: targeting critical periods in humans (PATCH; NCT07920081) (24 participants, first posted 5 Nov 2026). https://clinicaltrials.gov/study/NCT07920081
+
+## Issue #000 (sample, v2) (Thu 17 Dec 2026, Sample issue, version 2, prepared Thursday 17 December 2026, covering 7 to 13 December 2026)
+EMAIL STATUS: SENT 17 Dec 2026 12:22 UK to tb21@ic.ac.uk (sample v2; only the new press items are logged here, the papers were logged with issue 000)
+- Subject: Psychedelic Research Digest #000 (sample, v2): Lilly's DMT film, a new press-release section, two post styles
+- [000] Lilly's DMT cheek film beats placebo in treatment-resistant depression (Innovation Day investor slides, no stand-alone press release, 7 Dec 2026). https://www.clinicaltrialsarena.com/news/lillys-acquired-psychedelic-clears-phase-ii-trial/
+- [000] New Mexico's medical psilocybin rule takes effect, and two firms ask the DEA to import and make psilocybin (state rule and Federal Register notices, 8 and 10 Dec 2026 (round-up by Psychedelics Today)). https://psychedelicstoday.com/2026/12/14/weekly-psychedelic-news-december-14-2026/
+- [000] AbbVie takes bretisilocin into phase 3 for depression after a second phase 2 cohort (press release, 1 Dec 2026). https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study
+- [000] Helus Pharma raises US$143.75 million after its phase 3 psilocin readout (press releases, 2 and 3 Dec 2026). https://investingnews.com/helus-pharma-announces-closing-of-us-143-8-million-public-offering-of-common-shares/
+- [000] Ibogaine and psilocybin for veterans, tracked with wearables and EEG, in an ARPA-H study (press release (ACCESS Newswire), 4 Dec 2026). https://www.webull.com/news/16037215556232192

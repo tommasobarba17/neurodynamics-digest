@@ -1,7 +1,7 @@
 """Render one issue of Tom's digest from issues/<nnn>.json into an email-safe HTML file and a plain-text twin.
 
 Usage: python3 render_email.py issues/001.json
-Writes issues/001.html and issues/001.txt next to the JSON. An optional "posts" list (paper, heading, subheading, text, url, hashtags, optional note) is rendered at the end as "Post ideas for this week"; see post-style.md. Styling sits in one <style> block with short class names so the HTML stays small enough to pass to the Gmail tool.
+Writes issues/001.html and issues/001.txt next to the JSON. An optional "posts" list (paper, heading, subheading, text, url, hashtags, optional note and private_note) is rendered at the end as "Post ideas for this week"; see post-style.md. Styling sits in one <style> block with short class names so the HTML stays small enough to pass to the Gmail tool.
 """
 import html, json, os, sys
 
@@ -33,6 +33,8 @@ CSS = (f"body{{margin:0;padding:0;background:#fff}}"
 def item_html(it):
     tag = f'<span class="g">{esc(it["tag"])}</span>' if it.get("tag") else ""
     why = f'<p class="y"><b>Why it matters for you.</b> {esc(it["why"])}</p>' if it.get("why") else ""
+    if it.get("private_note"):
+        why += f'<p class="y"><i>{esc(it["private_note"])}</i></p>'
     return (f'<div class="it"><a class="t" href="{esc(it["url"])}">{esc(it["title"])}</a>{tag}'
             f'<div class="b">{esc(it.get("byline"))}</div><p class="s">{esc(it["summary"])}</p>{why}</div>')
 
@@ -44,9 +46,9 @@ def post_text(p):
 def posts_html(c):
     if not c.get("posts"):
         return ""
-    out = ['<h2>Post ideas for this week</h2><p class="n">Two ready-to-paste options in your usual format, with the heading and subheading for the Canva image.</p>']
+    out = ['<h2>Post ideas for this week</h2><p class="n">Two ready-to-paste options in two different styles, with the heading and subheading for the Canva image.</p>']
     for k, p in enumerate(c["posts"], 1):
-        note = f'<p class="cv"><i>{esc(p["note"])}</i></p>' if p.get("note") else ""
+        note = "".join(f'<p class="cv"><i>{esc(p[k])}</i></p>' for k in ("private_note", "note") if p.get(k))
         out.append(f'<div class="po"><h3>Option {k}: {esc(p["paper"])}</h3>{note}'
                    f'<p class="cv"><b>Canva heading:</b> {esc(p["heading"])}<br><b>Canva subheading:</b> {esc(p["subheading"])}</p>'
                    f'<p class="pt">{esc(post_text(p))}</p></div>')

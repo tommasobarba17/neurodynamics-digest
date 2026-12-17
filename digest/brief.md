@@ -1,4 +1,4 @@
-# Psychedelic Research Digest: brief (source of truth; last updated 16 Dec 2026)
+# Psychedelic Research Digest: brief (source of truth; last updated 17 Dec 2026)
 
 This file decides what goes into Tom's weekly digest. Every weekly run reads the latest version before choosing papers. When Tom asks for a change, in chat or by replying to an issue, write it here and add a dated line to the change log at the bottom.
 
@@ -26,7 +26,8 @@ This repo is public, so nothing in this file, the issue files or the logs may de
 Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate Godfrey, Leor Roseman, Matthias Liechti, Frederick Barrett, Gitte Knudsen, Malin Uthaug, Alan Davis. Papers from the Centre for Psychedelic Research are always worth flagging. (The search script's copy of this list is in `pipeline/queries.json`.)
 
 ## Skip
-- Job adverts, conference announcements, press releases without a paper.
+- Job adverts and conference announcements.
+- Routine company announcements: employee inducement grants, conference or webinar appearances, investor-day logistics, board changes at small companies.
 - Datasets and data or code deposits: papers only for now (Tom, 16 Dec 2026); datasets may be added later.
 - Non-psychedelic uses of "DMT" (disease-modifying therapy in MS, dance movement therapy).
 - Papers with no abstract online, unless they are clearly important; then give the title only and say the abstract was not yet available.
@@ -39,6 +40,7 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 5. Delivering psychedelic care
 6. Reviews worth reading
 7. New trials on ClinicalTrials.gov
+8. Industry and press releases
 
 ## Format and tone
 - 15 to 20 items in a normal week (Tom chose this length on 16 Dec 2026); fewer is fine when the week is quiet. Quality over quantity.
@@ -48,8 +50,17 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 - Only papers first published online during the window, or up to 14 days before it if they were indexed late and have not been sent. A print-issue date is not the publication date: journals such as JAMA print papers weeks after they appear online, so check the first-online date (Crossref `created` or `published-online`, or Europe PMC `firstIndexDate`, whichever is earliest) and drop anything older.
 - Never invent a paper, author, number or finding. Every item must come from its abstract or registry record, and every link must resolve.
 
+## Industry and press releases (section 8)
+Tom finds pharma and regulator news very useful (17 Dec 2026), so every issue has this section, kept separate from the papers.
+- What goes in: company announcements about psychedelic or psychedelic-adjacent drugs (trial results, including topline data shown at investor events; regulatory filings and decisions; new trials starting; financings, acquisitions and partnerships that change a programme), and regulator or government steps (FDA, EMA, MHRA, TGA, DEA scheduling and quota notices, US state programmes such as Oregon, Colorado and New Mexico).
+- Where to look each week: the newsrooms or investor pages of Compass Pathways, Usona Institute, Definium Therapeutics (formerly MindMed), GH Research, Helus Pharma (formerly Cybin), AbbVie (bretisilocin), Eli Lilly (the former AtaiBeckley programmes BPL-003 and VLS-01), Resilient (formerly Lykos), Reunion Neuroscience, Gilgamesh, Psyence BioMed, Optimi Health and similar; the wires (GlobeNewswire, Business Wire, PR Newswire, ACCESS Newswire); and weekly round-ups (Psychedelic Alpha, Psychedelics Today weekly news) to catch what the newsrooms miss. Use web search and fetch the release itself.
+- Same window as the papers (the previous Monday to Sunday), by the date on the release. Never repeat an item already in `sent-log.md`.
+- Each item: a plain title in our own words, byline (company or regulator, type of source, date), tag (Press release, Investor event, Financing, Regulator), a summary of what was announced with the key numbers, and "Why it matters for you" with the main caveat. Say when results are topline or company-reported and not yet peer reviewed, and when numbers come from investor slides rather than a release.
+- Paraphrase; never copy release text. Link the company's own release, or the most reliable report when there is no release.
+- Usually 2 to 6 items; leave the section out in a week with nothing worth reporting.
+
 ## Post ideas (end of every issue)
-- Two ready-to-paste social posts in English, on two different papers from the issue, following `post-style.md` exactly (Tom's own LinkedIn format: hook question, five 🧠 lines, takeaway, closing question, link, hashtag line), each with a Canva heading and subheading. Saved in the issue JSON under `posts` and shown at the end of the email.
+- Two ready-to-paste social posts in English following `post-style.md`, in two different styles: normally one news-style post on the strongest press item and one research-style post on a paper, each with a Canva heading and subheading. Vary the emoji by topic (🍄 for psilocybin), the opening, the heading style and the hashtags. Saved in the issue JSON under `posts` and shown at the end of the email.
 
 ## Delivery
 - Weekly, arriving Monday morning (about 07:30 UK time) and covering the previous Monday to Sunday. Sent automatically, not as a draft.
@@ -57,6 +68,7 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 - The issue is saved as `issues/<nnn>.json` (+ rendered `.html`/`.txt`), every item is logged in `sent-log.md` and `archive/items.jsonl` so nothing repeats and a website can be built later.
 
 ## Change log
+- 2026-12-17 (chat): Tom asked for a separate section of pharma and regulator press releases, and for the two post options to vary in style, with examples of his best-performing news posts (Compass, Helus) and 🍄 for psilocybin; post-style.md and section 8 updated.
 - 2026-12-16 (chat): brief created from Tom's research profile; email-only version chosen.
 - 2026-12-17 (chat): Tom asked for two ready-written post options each week in the exact structure of his LinkedIn posts (text, Canva heading and subheading), in English, at the end of the report; format recorded in post-style.md.
 - 2026-12-16 (chat): Tom asked for papers only (no datasets for now), for neuroimaging of the self and meditation to be added, and pointed out that the sample's JAMA mebufotenin trial had been online since late October, which led to the first-online date rule.

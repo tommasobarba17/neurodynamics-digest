@@ -2,8 +2,9 @@
 
 Usage: python3 log_issue.py issues/001.json "SENT 21 Dec 2026 07:12 UK to tb21@ic.ac.uk" "Psychedelic Research Digest #1: ..."
 Run it once per issue, after sending (or with a FAILED status if the send failed).
+Any "private_note" fields (conflict notes meant for the email only) are then removed from the JSON and the .html/.txt are re-rendered, because the repo is public.
 """
-import datetime as dt, json, os, re, sys
+import datetime as dt, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 src, status, subject = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -29,3 +30,14 @@ with open(os.path.join(HERE, "archive", "items.jsonl"), "a", encoding="utf-8") a
     for r in rows:
         f.write(json.dumps(r, ensure_ascii=False) + "\n")
 print(f"logged {len(rows)} items for issue {num}")
+
+# Private notes were for the email only; strip them from the files that get committed to the public repo.
+posts = c.get("posts") or []
+if any("private_note" in x for x in [it for s in c["sections"] for it in s["items"]] + posts):
+    for x in [it for s in c["sections"] for it in s["items"]] + posts:
+        x.pop("private_note", None)
+    with open(src, "w", encoding="utf-8") as f:
+        json.dump(c, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    subprocess.run([sys.executable, os.path.join(HERE, "render_email.py"), src], check=True)
+    print("removed private notes from the saved issue files")

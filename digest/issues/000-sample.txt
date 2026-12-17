@@ -1,8 +1,8 @@
-Psychedelic Research Digest · Issue 000 (sample)
-DMT is set against LSD and against breathwork, and repeated low-dose 5-MeO-DMT is piloted
-Sample issue prepared Wednesday 16 December 2026, covering papers that appeared 7 to 13 December 2026
+Psychedelic Research Digest · Issue 000 (sample, v2)
+Lilly's DMT film beats placebo in depression, DMT is set against LSD and breathwork, and low-dose 5-MeO-DMT is piloted
+Sample issue, version 2, prepared Thursday 17 December 2026, covering 7 to 13 December 2026
 
-Short-acting tryptamines had a busy week. Inhaled DMT was set against oral LSD in a cross-study comparison of the experience, an EEG study found a small but shared neural signature between the DMT state and breathwork, and a placebo-controlled pilot tested repeated low-dose sublingual 5-MeO-DMT in older adults with depressive and anxiety symptoms.
+Short-acting tryptamines had a busy week, in the journals and outside them. Eli Lilly showed investors phase 2b results for its DMT cheek film in treatment-resistant depression, which you will find in the new Industry and press releases section at the end. Inhaled DMT was set against oral LSD in a cross-study comparison of the experience, an EEG study found a small but shared neural signature between the DMT state and breathwork, and a placebo-controlled pilot tested repeated low-dose sublingual 5-MeO-DMT in older adults with depressive and anxiety symptoms.
 
 Elsewhere, several papers ask what the acute experience contributes to outcome, from the two dimensions of the psilocybin experience that tracked depression scores in a UK feasibility trial to an argument in the British Journal of Psychiatry that trials should work with expectancy rather than try to minimise it. A newly registered trial at Sant Pau in Barcelona will put that question to a direct test by pairing psilocybin with a drug that blocks the 5-HT2A receptor.
 
@@ -141,7 +141,89 @@ University of Colorado, Denver · Phase 1b · 10 participants · first posted 10
 https://clinicaltrials.gov/study/NCT07984678
 A safety and tolerability study of psilocybin-assisted psychotherapy in adults in remission from acute myeloid leukaemia, 90 to 180 days after a stem cell transplant, who are experiencing anxiety or emotional distress.
 
+7. INDUSTRY AND PRESS RELEASES
 
-This sample was built from papers indexed between 7 and 13 December 2026, found by searching PubMed, Europe PMC, OpenAlex, bioRxiv, medRxiv, arXiv and ClinicalTrials.gov and then checked against each paper's own record. Preprints have not been peer reviewed.
+Lilly's DMT cheek film beats placebo in treatment-resistant depression [Investor event]
+Eli Lilly · Innovation Day investor slides, no stand-alone press release · 7 Dec 2026
+https://www.clinicaltrialsarena.com/news/lillys-acquired-psychedelic-clears-phase-ii-trial/
+At its investor Innovation Day, Lilly showed the first results of Elumina, the phase 2b trial of VLS-01, the DMT film that dissolves against the inside of the cheek and came with its acquisition of AtaiBeckley. In 156 adults with treatment-resistant depression given two doses two weeks apart, MADRS scores (a clinician-rated depression scale scored 0 to 60) fell by 14.6 points at day 29 against 8.5 points with a placebo film, a 6.1-point difference that met the primary endpoint, and 43% responded against 19% on placebo. The gap was still 5.1 points at day 99 (12.8 against 7.7). Visual hallucinations were reported by 42% on VLS-01 and 4% on placebo, followed by oral discomfort (34% against 1%) and nausea (29% against 7%), and Lilly said most drug-related effects resolved within two hours. A phase 3 trial in major depressive disorder is planned for 2027, and the same presentation set a 2027 start for phase 3 of BPL-003, the intranasal 5-MeO-DMT from the same acquisition.
+Why it matters for you. It puts DMT itself, with a phase 3 plan, in the hands of one of the largest pharmaceutical companies, and it sits close to the intravenous DMT trial you co-authored (Erritzoe et al., 2026). The numbers come from investor slides rather than a paper or a press release, and with 42% reporting visual hallucinations against 4% on placebo, blinding will be the first question reviewers ask.
+
+New Mexico's medical psilocybin rule takes effect, and two firms ask the DEA to import and make psilocybin [Regulator]
+New Mexico and the US Drug Enforcement Administration · state rule and Federal Register notices · 8 and 10 Dec 2026 (round-up by Psychedelics Today)
+https://psychedelicstoday.com/2026/12/14/weekly-psychedelic-news-december-14-2026/
+New Mexico's permanent medical psilocybin rule (7.35.3 NMAC) took effect on 8 December, and the state health department says the programme is set to be running by 31 December. On 10 December the DEA published notices that Catalent Pharma Solutions has applied to import psilocybin and Kinetochem has applied to manufacture it, with comments due by 11 January and 8 February 2027 respectively.
+Why it matters for you. Unlike the non-medical services in Oregon and Colorado, New Mexico's programme is framed as medical treatment, and the DEA applications show the supply chain being prepared for a psilocybin product while Compass's application sits with the FDA.
+
+AbbVie takes bretisilocin into phase 3 for depression after a second phase 2 cohort [Press release]
+AbbVie · press release · 1 Dec 2026
+https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study
+Bretisilocin is a short-acting 5-HT2A agonist that AbbVie bought from Gilgamesh. The phase 2 study had no placebo arm: 126 adults with moderate to severe depression, in three cohorts of about 40, were randomised to a high dose (10 mg, then 15 mg two weeks later) or a very low dose. In the newly reported monotherapy cohort, MADRS scores fell by 15.5 points about 24 hours after the first high dose against 9.8 points with the low dose, and the high-dose group was 20.2 points below baseline at day 99, but the pre-specified day-14 comparison between doses was not statistically significant, which AbbVie attributes to a larger than expected low-dose response. More than 70% of patients were ready to leave the clinic within two hours and all within three. Placebo-controlled phase 3 trials, with the main reading taken 24 hours after dosing, are due to start before the end of 2026.
+Why it matters for you. Together with Lilly's film above, it shows large companies betting on short-acting psychedelics that fit a visit of two to three hours, and a 24-hour primary endpoint is a bet on speed. Without a placebo arm, the phase 2 numbers say little about the true effect size.
+
+Helus Pharma raises US$143.75 million after its phase 3 psilocin readout [Financing]
+Helus Pharma · press releases · 2 and 3 Dec 2026
+https://investingnews.com/helus-pharma-announces-closing-of-us-143-8-million-public-offering-of-common-shares/
+Helus priced a public offering at US$8.00 a share on 2 December and closed it the next day, selling 17,968,750 shares, including the underwriters' full option, for gross proceeds of US$143.75 million. The money is earmarked for HLP003, the deuterated psilocin that reported positive phase 3 APPROACH results as an add-on treatment for depression on 16 November, for HLP004 in generalised anxiety disorder, and for general purposes.
+Why it matters for you. HLP004 is a deuterated form of DMT, so part of this money funds the closest commercial relative of the DMT work you know best. The second phase 3 trial of HLP003, EMBRACE, is not expected to read out until the fourth quarter of 2027.
+
+Ibogaine and psilocybin for veterans, tracked with wearables and EEG, in an ARPA-H study [Press release]
+Beond and INVI MindHealth · press release (ACCESS Newswire) · 4 Dec 2026
+https://www.webull.com/news/16037215556232192
+AURORA, a two-year study funded through ARPA-H's EVIDENT programme and led by INVI MindHealth with Lynnette Averill of Baylor College of Medicine as principal investigator, began treating its first veteran cohort on 5 December. Ibogaine for PTSD and alcohol use disorder is given at Beond's clinic in Cancún, and psilocybin-assisted therapy for PTSD and traumatic brain injury, alongside TMS for opioid use disorder, at the Menninger Clinic in Houston. Each veteran is followed for six months after treatment with an Oura ring, Epitel's REMI wearable EEG, standard questionnaires and social-connection data. The release does not say how many veterans will take part.
+Why it matters for you. It is an attempt to find objective markers of response, wearable EEG included, across psychedelic and non-psychedelic treatments in real clinics. Without a control group it cannot say what caused any change.
+
+POST IDEA, OPTION 1: Lilly's DMT film in treatment-resistant depression (press section)
+Canva heading: LILLY'S DMT FILM BEATS PLACEBO IN DEPRESSION
+Canva subheading: Two doses, two weeks apart. 43% of patients responded, against 19% on placebo.
+
+Eli Lilly's #DMT film has beaten placebo in treatment-resistant #depression.
+
+At its investor day, Lilly shared the first results from Elumina, a placebo-controlled trial of VLS-01, a thin film of DMT that dissolves inside the cheek.
+
+💊 156 adults with treatment-resistant depression received two doses two weeks apart, or a placebo film.
+
+💊 After four weeks, scores on the MADRS, a 60-point depression scale, fell by 14.6 points with DMT and by 8.5 points with placebo.
+
+💊 43% of patients on DMT responded to treatment, compared with 19% on placebo, and the gap with placebo was still there about three months after the second dose.
+
+💊 What makes it different? DMT is short-acting, so the whole experience is designed to fit within a two-hour clinic visit.
+
+💊 One limitation: these are topline results from investor slides, not a peer-reviewed paper, and 42% of patients on DMT reported visual hallucinations, which makes a placebo hard to disguise.
+
+Lilly now plans a Phase 3 trial in major depressive disorder in 2027.
+
+Is the world ready for a psychedelic from big pharma?
+
+https://www.clinicaltrialsarena.com/news/lillys-acquired-psychedelic-clears-phase-ii-trial/
+
+#mentalhealth #psychedelics #pharma #psychiatry #neuroscience #psychedelicscience
+
+POST IDEA, OPTION 2: Ko et al., dimensions of the psilocybin experience and depression (eClinicalMedicine)
+Canva heading: What a psilocybin trip feels like might matter
+Canva subheading: New clinical research links two dimensions of the psilocybin experience to depression outcomes.
+
+Does what a psilocybin trip feels like shape how well it treats #depression? A new study suggests the kind of experience may matter more than its overall intensity.
+
+🍄 Researchers re-analysed a UK trial in which 29 people with treatment-resistant depression received 25 mg of #psilocybin or placebo, with psychological support.
+
+🍄 Two dimensions of the experience, oceanic boundlessness (feelings of unity and bliss) and dread of ego dissolution (anxiety about losing one's sense of self), improved predictions of depression scores three weeks later.
+
+🍄 Describing the experience with five dimensions predicted outcomes better than a single intensity score.
+
+🍄 Interestingly, in exploratory analyses the two pulled in opposite directions: boundlessness went with lower depression scores, dread with higher ones.
+
+🍄 One limitation: the sample was small, the individual estimates were imprecise, and the analysis approach was chosen after the researchers had seen the data.
+
+These findings suggest that the quality of the psychedelic experience, not just its strength, could matter for recovery.
+
+Could helping patients through moments of dread make psilocybin therapy work better?
+
+https://doi.org/10.1016/j.eclinm.2026.104379
+
+#mentalhealth #mushrooms #psilocybin #psychiatry #psychology #psychedelicscience
+
+
+This sample was built from papers indexed between 7 and 13 December 2026, found by searching PubMed, Europe PMC, OpenAlex, bioRxiv, medRxiv, arXiv and ClinicalTrials.gov and then checked against each paper's own record. Industry news comes from company newsrooms, the press-release wires and weekly round-ups, checked against the company's own page where there is one. Preprints have not been peer reviewed, and company results are company-reported.
 To shape future issues, reply to this email or tell Claude in chat, for example "more like the breathwork paper" or "skip qualitative studies".
 Prepared by Claude for Tom Barba.
