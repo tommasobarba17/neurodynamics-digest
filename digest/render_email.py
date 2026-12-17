@@ -1,7 +1,7 @@
 """Render one issue of Tom's digest from issues/<nnn>.json into an email-safe HTML file and a plain-text twin.
 
 Usage: python3 render_email.py issues/001.json
-Writes issues/001.html and issues/001.txt next to the JSON. Styling sits in one <style> block with short class names so the HTML stays small enough to pass to the Gmail tool.
+Writes issues/001.html and issues/001.txt next to the JSON. An optional "posts" list (paper, heading, subheading, text, url, hashtags, optional note) is rendered at the end as "Post ideas for this week"; see post-style.md. Styling sits in one <style> block with short class names so the HTML stays small enough to pass to the Gmail tool.
 """
 import html, json, os, sys
 
@@ -24,7 +24,10 @@ CSS = (f"body{{margin:0;padding:0;background:#fff}}"
        f"a.t{{font-size:16px;font-weight:600;line-height:1.35;color:{INK};text-decoration:none}}"
        f".g{{background:{TAGBG};color:{ACCENT};font-size:11px;font-weight:600;text-transform:uppercase;padding:1px 6px;margin-left:6px}}"
        f".s,.y{{font-size:14px;line-height:1.55;color:{INK};margin:0}}.y{{margin-top:6px}}.y b{{color:{ACCENT}}}"
-       f".f{{border-top:1px solid {RULE};margin-top:28px;padding-top:14px;font-size:12px;line-height:1.5;color:{MUTED}}}.f p{{margin:0 0 8px}}")
+       f".f{{border-top:1px solid {RULE};margin-top:28px;padding-top:14px;font-size:12px;line-height:1.5;color:{MUTED}}}.f p{{margin:0 0 8px}}"
+       f".po{{border:1px solid {RULE};background:#fafafa;padding:14px 16px;margin:0 0 22px}}.po h3{{font-size:15px;margin:0 0 8px}}"
+       f".cv{{font-size:13px;line-height:1.5;margin:0 0 10px}}.cv b{{color:{ACCENT}}}"
+       f".pt{{white-space:pre-wrap;font-size:14px;line-height:1.55;margin:0;padding-top:10px;border-top:1px dashed {RULE}}}")
 
 
 def item_html(it):
@@ -34,11 +37,28 @@ def item_html(it):
             f'<div class="b">{esc(it.get("byline"))}</div><p class="s">{esc(it["summary"])}</p>{why}</div>')
 
 
+def post_text(p):
+    return f'{p["text"].strip()}\n\n{p["url"]}\n\n{p["hashtags"]}'
+
+
+def posts_html(c):
+    if not c.get("posts"):
+        return ""
+    out = ['<h2>Post ideas for this week</h2><p class="n">Two ready-to-paste options in your usual format, with the heading and subheading for the Canva image.</p>']
+    for k, p in enumerate(c["posts"], 1):
+        note = f'<p class="cv"><i>{esc(p["note"])}</i></p>' if p.get("note") else ""
+        out.append(f'<div class="po"><h3>Option {k}: {esc(p["paper"])}</h3>{note}'
+                   f'<p class="cv"><b>Canva heading:</b> {esc(p["heading"])}<br><b>Canva subheading:</b> {esc(p["subheading"])}</p>'
+                   f'<p class="pt">{esc(post_text(p))}</p></div>')
+    return "".join(out)
+
+
 def render(c):
     secs = []
     for i, s in enumerate(c["sections"], 1):
         note = f'<p class="n">{esc(s["note"])}</p>' if s.get("note") else ""
         secs.append(f'<h2>{i}. {esc(s["title"])}</h2>{note}' + "".join(item_html(it) for it in s["items"]))
+    secs.append(posts_html(c))
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
             f'<title>{esc(c["name"])} #{esc(c["issue"])}</title><style>{CSS}</style></head><body><div class="w">'
             f'<div class="k">{esc(c["name"])} · Issue {esc(c["issue"])}</div><h1>{esc(c["headline"])}</h1>'
@@ -56,6 +76,8 @@ def render_text(c):
             if it.get("why"):
                 L.append("Why it matters for you. " + it["why"])
             L.append("")
+    for k, p in enumerate(c.get("posts") or [], 1):
+        L += [f'POST IDEA, OPTION {k}: {p["paper"]}', f'Canva heading: {p["heading"]}', f'Canva subheading: {p["subheading"]}', "", post_text(p), ""]
     L += [""] + c["footer"]
     return "\n".join(L)
 

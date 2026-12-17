@@ -48,6 +48,9 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 - Only papers first published online during the window, or up to 14 days before it if they were indexed late and have not been sent. A print-issue date is not the publication date: journals such as JAMA print papers weeks after they appear online, so check the first-online date (Crossref `created` or `published-online`, or Europe PMC `firstIndexDate`, whichever is earliest) and drop anything older.
 - Never invent a paper, author, number or finding. Every item must come from its abstract or registry record, and every link must resolve.
 
+## Post ideas (end of every issue)
+- Two ready-to-paste social posts in English, on two different papers from the issue, following `post-style.md` exactly (Tom's own LinkedIn format: hook question, five 🧠 lines, takeaway, closing question, link, hashtag line), each with a Canva heading and subheading. Saved in the issue JSON under `posts` and shown at the end of the email.
+
 ## Delivery
 - Weekly, arriving Monday morning (about 07:30 UK time) and covering the previous Monday to Sunday. Sent automatically, not as a draft.
 - Sent by email from Tom's Gmail; the recipient address and send time live in the scheduled task, not in this public file.
@@ -55,5 +58,6 @@ Christopher Timmermann, Robin Carhart-Harris, David Erritzoe, David Nutt, Kate G
 
 ## Change log
 - 2026-12-16 (chat): brief created from Tom's research profile; email-only version chosen.
+- 2026-12-17 (chat): Tom asked for two ready-written post options each week in the exact structure of his LinkedIn posts (text, Canva heading and subheading), in English, at the end of the report; format recorded in post-style.md.
 - 2026-12-16 (chat): Tom asked for papers only (no datasets for now), for neuroimaging of the self and meditation to be added, and pointed out that the sample's JAMA mebufotenin trial had been online since late October, which led to the first-online date rule.
 - 2026-12-16 (chat): Tom chose Monday-morning delivery, automatic sending to his Imperial address, and 15 to 20 items a week.
