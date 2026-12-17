@@ -107,3 +107,7 @@ EMAIL STATUS: SENT 17 Dec 2026 12:22 UK to tb21@ic.ac.uk (sample v2; only the ne
 - [000] AbbVie takes bretisilocin into phase 3 for depression after a second phase 2 cohort (press release, 1 Dec 2026). https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study
 - [000] Helus Pharma raises US$143.75 million after its phase 3 psilocin readout (press releases, 2 and 3 Dec 2026). https://investingnews.com/helus-pharma-announces-closing-of-us-143-8-million-public-offering-of-common-shares/
 - [000] Ibogaine and psilocybin for veterans, tracked with wearables and EEG, in an ARPA-H study (press release (ACCESS Newswire), 4 Dec 2026). https://www.webull.com/news/16037215556232192
+
+## Issue #000 (sample, v3) (Thu 17 Dec 2026, same items as v2)
+EMAIL STATUS: SENT 17 Dec 2026 12:30 UK to tb21@ic.ac.uk (final sample: three post options, research posts first and the press-release post last; no new items to log)
+- Subject: Psychedelic Research Digest #000 (sample, final): three post options, press releases at the end

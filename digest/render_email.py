@@ -46,7 +46,7 @@ def post_text(p):
 def posts_html(c):
     if not c.get("posts"):
         return ""
-    out = ['<h2>Post ideas for this week</h2><p class="n">Two ready-to-paste options in two different styles, with the heading and subheading for the Canva image.</p>']
+    out = ['<h2>Post ideas for this week</h2><p class="n">Ready-to-paste options in your usual format, with the heading and subheading for the Canva image.</p>']
     for k, p in enumerate(c["posts"], 1):
         note = "".join(f'<p class="cv"><i>{esc(p[k])}</i></p>' for k in ("private_note", "note") if p.get(k))
         out.append(f'<div class="po"><h3>Option {k}: {esc(p["paper"])}</h3>{note}'

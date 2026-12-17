@@ -1,8 +1,8 @@
 {
  "name": "Psychedelic Research Digest",
- "issue": "000 (sample, v2)",
+ "issue": "000 (sample, v3)",
  "headline": "Lilly's DMT film beats placebo in depression, DMT is set against LSD and breathwork, and low-dose 5-MeO-DMT is piloted",
- "date_line": "Sample issue, version 2, prepared Thursday 17 December 2026, covering 7 to 13 December 2026",
+ "date_line": "Sample issue, final version, prepared Thursday 17 December 2026, covering 7 to 13 December 2026",
  "intro": [
   "Short-acting tryptamines had a busy week, in the journals and outside them. Eli Lilly showed investors phase 2b results for its DMT cheek film in treatment-resistant depression, which you will find in the new Industry and press releases section at the end. Inhaled DMT was set against oral LSD in a cross-study comparison of the experience, an EEG study found a small but shared neural signature between the DMT state and breathwork, and a placebo-controlled pilot tested repeated low-dose sublingual 5-MeO-DMT in older adults with depressive and anxiety symptoms.",
   "Elsewhere, several papers ask what the acute experience contributes to outcome, from the two dimensions of the psilocybin experience that tracked depression scores in a UK feasibility trial to an argument in the British Journal of Psychiatry that trials should work with expectancy rather than try to minimise it. A newly registered trial at Sant Pau in Barcelona will put that question to a direct test by pairing psilocybin with a drug that blocks the 5-HT2A receptor."
@@ -243,22 +243,29 @@
  ],
  "posts": [
   {
-   "paper": "Lilly's DMT film in treatment-resistant depression (press section)",
-   "note": "News style, like your Compass and Helus posts, with 💊 because DMT is not a mushroom. Lilly put out no stand-alone press release, so the link is a trial-news report of the investor slides; swap in Lilly's own page if one appears.",
-   "heading": "LILLY'S DMT FILM BEATS PLACEBO IN DEPRESSION",
-   "subheading": "Two doses, two weeks apart. 43% of patients responded, against 19% on placebo.",
-   "text": "Eli Lilly's #DMT film has beaten placebo in treatment-resistant #depression.\n\nAt its investor day, Lilly shared the first results from Elumina, a placebo-controlled trial of VLS-01, a thin film of DMT that dissolves inside the cheek.\n\n💊 156 adults with treatment-resistant depression received two doses two weeks apart, or a placebo film.\n\n💊 After four weeks, scores on the MADRS, a 60-point depression scale, fell by 14.6 points with DMT and by 8.5 points with placebo.\n\n💊 43% of patients on DMT responded to treatment, compared with 19% on placebo, and the gap with placebo was still there about three months after the second dose.\n\n💊 What makes it different? DMT is short-acting, so the whole experience is designed to fit within a two-hour clinic visit.\n\n💊 One limitation: these are topline results from investor slides, not a peer-reviewed paper, and 42% of patients on DMT reported visual hallucinations, which makes a placebo hard to disguise.\n\nLilly now plans a Phase 3 trial in major depressive disorder in 2027.\n\nIs the world ready for a psychedelic from big pharma?",
-   "url": "https://www.clinicaltrialsarena.com/news/lillys-acquired-psychedelic-clears-phase-ii-trial/",
-   "hashtags": "#mentalhealth #psychedelics #pharma #psychiatry #neuroscience #psychedelicscience"
+   "paper": "Wießner et al., DMT vs LSD (Psychiatry Research)",
+   "heading": "A 10-minute DMT trip might feel like LSD",
+   "subheading": "New research finds DMT and LSD share a core experience, but LSD brings more meaning and joy.",
+   "text": "Can a 10-minute #DMT trip match a 10-hour #LSD experience? A new study suggests the two share a core experience, but differ in meaning and joy.\n\n🧠 Researchers compared two placebo-controlled studies in healthy volunteers, one giving inhaled DMT to 25 people and one giving LSD to 24, using the same questionnaires.\n\n🧠 Despite lasting around 10 minutes versus 10 hours, both drugs produced a similar intensity and similar perceptual, self-related and #mystical experiences.\n\n🧠 LSD, however, produced a stronger overall altered state, with more meaning, insight, joy and bliss.\n\n🧠 Interestingly, the different effects of DMT were more tightly linked to one another, suggesting a more compressed experience packed into a short time.\n\n🧠 One limitation: the comparison was made across two separate studies rather than in the same people, so the findings are preliminary.\n\nThese findings suggest that short- and long-acting psychedelics share a common core, while LSD may bring more of the meaningful and joyful moments.\n\nCould the length of a psychedelic experience shape its therapeutic potential?",
+   "url": "https://doi.org/10.1016/j.psychres.2026.117692",
+   "hashtags": "#neuroscience #mentalhealth #pharmacology #psychedelicscience #psychiatry #DMT"
   },
   {
-   "paper": "Ko et al., dimensions of the psilocybin experience and depression (eClinicalMedicine)",
-   "note": "Research style, like your breathwork post, with 🍄 because it is about psilocybin.",
-   "heading": "What a psilocybin trip feels like might matter",
-   "subheading": "New clinical research links two dimensions of the psilocybin experience to depression outcomes.",
-   "text": "Does what a psilocybin trip feels like shape how well it treats #depression? A new study suggests the kind of experience may matter more than its overall intensity.\n\n🍄 Researchers re-analysed a UK trial in which 29 people with treatment-resistant depression received 25 mg of #psilocybin or placebo, with psychological support.\n\n🍄 Two dimensions of the experience, oceanic boundlessness (feelings of unity and bliss) and dread of ego dissolution (anxiety about losing one's sense of self), improved predictions of depression scores three weeks later.\n\n🍄 Describing the experience with five dimensions predicted outcomes better than a single intensity score.\n\n🍄 Interestingly, in exploratory analyses the two pulled in opposite directions: boundlessness went with lower depression scores, dread with higher ones.\n\n🍄 One limitation: the sample was small, the individual estimates were imprecise, and the analysis approach was chosen after the researchers had seen the data.\n\nThese findings suggest that the quality of the psychedelic experience, not just its strength, could matter for recovery.\n\nCould helping patients through moments of dread make psilocybin therapy work better?",
-   "url": "https://doi.org/10.1016/j.eclinm.2026.104379",
-   "hashtags": "#mentalhealth #mushrooms #psilocybin #psychiatry #psychology #psychedelicscience"
+   "paper": "Calder et al., sex, hormones and the LSD experience (bioRxiv preprint)",
+   "heading": "Women might feel LSD more strongly than men",
+   "subheading": "New research links stronger LSD effects to sex hormones and hormonal contraception.",
+   "text": "Do women and men experience #psychedelics differently? A new study suggests women may feel the effects of LSD more strongly, and #hormones may play a part.\n\n🧠 Researchers measured estradiol and progesterone in 43 healthy people before giving them 100 µg of LSD, as part of a placebo-controlled trial.\n\n🧠 Women reported stronger altered states, more #mystical experiences and more ego dissolution, the feeling of losing one's sense of self.\n\n🧠 On #EEG, women also showed a greater drop in brain-wave power, a well-known signature of the psychedelic state.\n\n🧠 Interestingly, women taking hormonal contraception drove most of these differences, and higher progesterone went with stronger experiences.\n\n🧠 One limitation: the study awaits peer review, the groups of women were small, and differences in body weight and drug levels explained some of the gap.\n\nThese findings suggest that sex and hormones could be an overlooked source of variation in how people respond to psychedelics.\n\nCould psychedelic doses one day be tailored to a person's hormones?",
+   "url": "https://doi.org/10.64898/2026.12.04.771320",
+   "hashtags": "#neuroscience #mentalhealth #pharmacology #psychedelicscience #psychiatry #womenshealth"
+  },
+  {
+   "paper": "Lilly's DMT film in treatment-resistant depression (press section)",
+   "note": "Only offered in weeks with big industry news, so it goes last. Lilly put out no stand-alone press release, so the link is a report of the investor slides.",
+   "heading": "LILLY'S DMT FILM BEATS PLACEBO IN DEPRESSION",
+   "subheading": "Two doses, two weeks apart. 43% of patients responded, against 19% on placebo.",
+   "text": "Eli Lilly's #DMT film has beaten placebo in treatment-resistant #depression.\n\nAt its investor day, Lilly shared the first results from Elumina, a placebo-controlled trial of VLS-01, a thin film of DMT that dissolves inside the cheek.\n\n🧠 156 adults with treatment-resistant depression received two doses two weeks apart, or a placebo film.\n\n🧠 After four weeks, scores on the MADRS, a 60-point depression scale, fell by 14.6 points with DMT and by 8.5 points with placebo.\n\n🧠 43% of patients on DMT responded to treatment, compared with 19% on placebo, and the gap with placebo was still there about three months after the second dose.\n\n🧠 What makes it different? DMT is short-acting, so the whole experience is designed to fit within a two-hour clinic visit.\n\n🧠 One limitation: these are topline results from investor slides, not a peer-reviewed paper, and 42% of patients on DMT reported visual hallucinations, which makes a placebo hard to disguise.\n\nLilly now plans a Phase 3 trial in major depressive disorder in 2027.\n\nIs the world ready for a psychedelic from big pharma?",
+   "url": "https://www.clinicaltrialsarena.com/news/lillys-acquired-psychedelic-clears-phase-ii-trial/",
+   "hashtags": "#mentalhealth #psychedelics #pharma #psychiatry #neuroscience #psychedelicscience"
   }
  ]
 }

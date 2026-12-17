@@ -60,7 +60,7 @@ Tom finds pharma and regulator news very useful (17 Dec 2026), so every issue ha
 - Usually 2 to 6 items; leave the section out in a week with nothing worth reporting.
 
 ## Post ideas (end of every issue)
-- Two ready-to-paste social posts in English following `post-style.md`, in two different styles: normally one news-style post on the strongest press item and one research-style post on a paper, each with a Canva heading and subheading. Vary the emoji by topic (🍄 for psilocybin), the opening, the heading style and the hashtags. Saved in the issue JSON under `posts` and shown at the end of the email.
+- Three ready-to-paste social posts in English following `post-style.md`, on three different items, each with a Canva heading and subheading. Options 1 and 2 are research posts on papers in Tom's usual format; Option 3 is a news post on a press release only when there is a genuinely interesting one, and otherwise a third research post. Saved in the issue JSON under `posts` and shown at the end of the email.
 
 ## Delivery
 - Weekly, arriving Monday morning (about 07:30 UK time) and covering the previous Monday to Sunday. Sent automatically, not as a draft.
@@ -68,6 +68,7 @@ Tom finds pharma and regulator news very useful (17 Dec 2026), so every issue ha
 - The issue is saved as `issues/<nnn>.json` (+ rendered `.html`/`.txt`), every item is logged in `sent-log.md` and `archive/items.jsonl` so nothing repeats and a website can be built later.
 
 ## Change log
+- 2026-12-17 (chat, later): Tom preferred the research-post format (approved two examples, now in post-style.md), asked for three post options with any press-release post last, and for the press section to stay at the end of the email because interesting press releases are not there every week. He thinks studies do as well as news posts.
 - 2026-12-17 (chat): Tom asked for a separate section of pharma and regulator press releases, and for the two post options to vary in style, with examples of his best-performing news posts (Compass, Helus) and 🍄 for psilocybin; post-style.md and section 8 updated.
 - 2026-12-16 (chat): brief created from Tom's research profile; email-only version chosen.
 - 2026-12-17 (chat): Tom asked for two ready-written post options each week in the exact structure of his LinkedIn posts (text, Canva heading and subheading), in English, at the end of the report; format recorded in post-style.md.
